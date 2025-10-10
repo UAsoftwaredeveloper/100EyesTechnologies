@@ -1,5 +1,5 @@
 
-import React, { Component, CElement } from "react";
+import React from "react";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Layout from "./pages/shared/Layout";
 import Testimonial from "./pages/Testimonial";
@@ -9,39 +9,36 @@ import Feature from "./pages/Feature";
 import Service from "./pages/Service";
 import Contact from "./pages/Contact";
 import Home from "./pages/Home";
+import AboutUs from './pages/AboutUs'
+import Blogs from './pages/Blogs'
+import CallUs from './pages/CallUs'
+import PrivacyPolicy from './pages/PrivacyPolicy'
+import Terms from './pages/Terms'
+import Sitemap from './pages/Sitemap'
 
 import NotFound from "./pages/NotFound";
 
 function ChangeApp() {
-var vss="About";
-    const routeObjectArrar = [
-        {
-            path: "about-us",
-            componentName: "About",
-            componentPath:"/pages/About"
-        }
-    ]
-    
     return (
         <BrowserRouter>
             <Routes>
                 <Route path="/" element={<Layout />}>
                     <Route index element={<Home />}></Route>
                     <Route path="index" element={<Home />}></Route>
-                    {
-                        routeObjectArrar.map((obj, index) => {
-                            let DynamicComponent=require("."+obj.componentPath).default;
-                            debugger;
-                            return <Route path={obj.path} key={index}  element=<DynamicComponent key={obj.componentName}/>/>
-                        })
-                    }
+                    {/* Static routes defined below */}
 
+                    <Route path="about-us" element={<AboutUs />}></Route>
                     <Route path="contact-us" element={<Contact />}></Route>
                     <Route path="service" element={<Service />}></Route>
                     <Route path="feature" element={<Feature />}></Route>
                     <Route path="appointment" element={<Appointment />}></Route>
                     <Route path="team" element={<Team />}></Route>
-                    <Route path="testmonial" element={<Testimonial />}></Route>
+                    <Route path="testimonial" element={<Testimonial />}></Route>
+                    <Route path="blogs" element={<Blogs />}></Route>
+                    <Route path="call-us" element={<CallUs />}></Route>
+                    <Route path="privacy" element={<PrivacyPolicy />}></Route>
+                    <Route path="terms" element={<Terms />}></Route>
+                    <Route path="sitemap" element={<Sitemap />}></Route>
                     <Route path="*" element={<NotFound />}></Route>
                 </Route>
             </Routes>

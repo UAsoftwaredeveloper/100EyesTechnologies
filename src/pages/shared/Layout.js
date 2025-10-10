@@ -14,37 +14,35 @@ export default function Layout() {
                 <div className="container">
                     <div className="row g-5 py-5">
                         <div className="col-lg-6 pe-lg-5">
-                            <Link to="index" className="navbar-brand">
-                                <h1 className="h1 text-primary mb-0">Lab<span className="text-white">sky</span></h1>
+                            <Link to="/" className="navbar-brand">
+                                <h1 className="h1 text-primary mb-0">100Eyes<span className="text-white"> Technologies</span></h1>
                             </Link>
-                            <p className="fs-5 mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue, iaculis id elit eget, ultrices pulvinar tortor.</p>
-                            <p><i className="fa fa-map-marker-alt me-2" />123 Street, New York, USA</p>
-                            <p><i className="fa fa-phone-alt me-2" />+012 345 67890</p>
-                            <p><i className="fa fa-envelope me-2" />info@example.com</p>
+                            <p className="fs-5 mb-4">100Eyes Technologies Pvt Ltd provides enterprise-grade software solutions and consultancy. We build reliable, scalable products for our clients.</p>
+                            <p><i className="fa fa-map-marker-alt me-2" />Mumbai, India</p>
+                            <p><i className="fa fa-phone-alt me-2" />+91 98765 43210</p>
+                            <p><i className="fa fa-envelope me-2" />contact@100eyestech.com</p>
                             <div className="d-flex mt-4">
-                                <a className="btn btn-lg-square btn-primary me-2" href="#"><i className="fab fa-twitter" /></a>
-                                <a className="btn btn-lg-square btn-primary me-2" href="#"><i className="fab fa-facebook-f" /></a>
-                                <a className="btn btn-lg-square btn-primary me-2" href="#"><i className="fab fa-linkedin-in" /></a>
-                                <a className="btn btn-lg-square btn-primary me-2" href="#"><i className="fab fa-instagram" /></a>
+                                <Link className="btn btn-lg-square btn-primary me-2" to="/blogs"><i className="fab fa-twitter" /></Link>
+                                <Link className="btn btn-lg-square btn-primary me-2" to="/about-us"><i className="fab fa-facebook-f" /></Link>
+                                <Link className="btn btn-lg-square btn-primary me-2" to="/service"><i className="fab fa-linkedin-in" /></Link>
+                                <Link className="btn btn-lg-square btn-primary me-2" to="/contact-us"><i className="fab fa-instagram" /></Link>
                             </div>
                         </div>
                         <div className="col-lg-6 ps-lg-5">
                             <div className="row g-5">
                                 <div className="col-sm-6">
                                     <h4 className="text-light mb-4">Quick Links</h4>
-                                    <a className="btn btn-link" href>About Us</a>
-                                    <a className="btn btn-link" href>Contact Us</a>
-                                    <a className="btn btn-link" href>Our Services</a>
-                                    <a className="btn btn-link" href>Terms &amp; Condition</a>
-                                    <a className="btn btn-link" href>Support</a>
+                                    <Link className="btn btn-link" to="/about-us">About Us</Link>
+                                    <Link className="btn btn-link" to="/contact-us">Contact Us</Link>
+                                    <Link className="btn btn-link" to="/service">Our Services</Link>
+                                    <Link className="btn btn-link" to="/blogs">Blogs</Link>
+                                    <Link className="btn btn-link" to="/call-us">Call Us</Link>
                                 </div>
                                 <div className="col-sm-6">
-                                    <h4 className="text-light mb-4">Popular Links</h4>
-                                    <a className="btn btn-link" href>About Us</a>
-                                    <a className="btn btn-link" href>Contact Us</a>
-                                    <a className="btn btn-link" href>Our Services</a>
-                                    <a className="btn btn-link" href>Terms &amp; Condition</a>
-                                    <a className="btn btn-link" href>Support</a>
+                                    <h4 className="text-light mb-4">Legal</h4>
+                                    <Link className="btn btn-link" to="/privacy">Privacy Policy</Link>
+                                    <Link className="btn btn-link" to="/terms">Terms &amp; Conditions</Link>
+                                    <Link className="btn btn-link" to="/sitemap">Site Map</Link>
                                 </div>
                                 <div className="col-sm-12">
                                     <h4 className="text-light mb-4">Newsletter</h4>
@@ -69,18 +67,17 @@ export default function Layout() {
                     <div className="container">
                         <div className="row">
                             <div className="col-md-6 text-center text-md-start">
-                                <p className="mb-0">© <Link to="#">Your Site Name</Link>. All Rights Reserved.</p>
+                                <p className="mb-0">© 2025 100Eyes Technologies Pvt Ltd. All Rights Reserved.</p>
                             </div>
                             <div className="col-md-6 text-center text-md-end">
-                                {/*/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. *** /*/}
-                                <p className="mb-0">Designed by <Link href="https://htmlcodex.com">HTML Codex</Link><br />Distributed by <Link href="https://themewagon.com">ThemeWagon</Link></p>
+                                <p className="mb-0">Designed by 100Eyes Technologies</p>
                             </div>
                         </div>
                     </div>
                 </div>
                 {/* Copyright End */}
                 {/* Back to Top */}
-                <Link to="#" className="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i className="bi bi-arrow-up" /></Link>
+                <button onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i className="bi bi-arrow-up" /></button>
             </div>
 
         </>

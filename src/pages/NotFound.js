@@ -1,8 +1,7 @@
 import React from 'react'
-import { useRouteError } from 'react-router-dom'
-var err=new Error("404 Page Not Found");
-export default function NotFound(){return (
-    
-        <div><h1>404 Page</h1></div>
-)
+
+export default function NotFound(){
+        return (
+                <div className="container my-5"><h1>404 Page</h1><p>The page you requested was not found.</p></div>
+        )
 }

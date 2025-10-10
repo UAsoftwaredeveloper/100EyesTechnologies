@@ -5,9 +5,9 @@ export default function Menu() {
     return (
         <>
             {/* Navbar Start */}
-            <div className="container-fluid sticky-top">
+            <div className="container-fluid mt-4 py-3 bg-white shadow-sm">
                 <div className="container">
-                    <nav className="navbar navbar-expand-lg navbar-light bg-white py-lg-0 px-lg-3">
+                    <nav className="navbar navbar-expand-lg navbar-light bg-white py-lg-0 px-lg-3 site-navbar sticky-top">
                         <Link to="index" className="navbar-brand d-lg-none">
                             <h1 className="text-primary m-0">Lab<span className="text-dark">sky</span></h1>
                         </Link>
@@ -16,26 +16,18 @@ export default function Menu() {
                         </button>
                         <div className="collapse navbar-collapse" id="navbarCollapse">
                             <div className="navbar-nav">
-                                <Link to="/" className="nav-item nav-Link">Home</Link>
-                                <Link to="about-us" className="nav-item nav-link">About</Link>
-                                <Link to="service" className="nav-item nav-link">Services</Link>
-                                <div className="nav-item dropdown">
-                                    <Link to="#" className="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</Link>
-                                    <div className="dropdown-menu bg-light m-0">
-                                        <Link to="feature" className="dropdown-item">Features</Link>
-                                        <Link to="team" className="dropdown-item">Our Team</Link>
-                                        <Link to="testimonial" className="dropdown-item">Testimonial</Link>
-                                        <Link to="appoinment" className="dropdown-item">Appoinment</Link>
-                                        <Link to="404" className="dropdown-item">404 Page</Link>
-                                    </div>
-                                </div>
-                                <Link to="contact" className="nav-item nav-link">Contact</Link>
+                                <Link to="/" className="nav-item nav-link">Home</Link>
+                                <Link to="about-us" className="nav-item nav-link">About Us</Link>
+                                <Link to="service" className="nav-item nav-link">Our Services</Link>
+                                <Link to="blogs" className="nav-item nav-link">Blogs</Link>
+                                <Link to="contact-us" className="nav-item nav-link">Contact Us</Link>
+                                <Link to="call-us" className="nav-item nav-link">Call Us</Link>
                             </div>
                             <div className="ms-auto d-none d-lg-flex">
-                                <Link className="btn btn-sm-square btn-primary ms-2" to><i className="fab fa-facebook-f" /></Link>
-                                <Link className="btn btn-sm-square btn-primary ms-2" to><i className="fab fa-twitter" /></Link>
-                                <Link className="btn btn-sm-square btn-primary ms-2" to><i className="fab fa-linkedin-in" /></Link>
-                                <Link className="btn btn-sm-square btn-primary ms-2" to><i className="fab fa-youtube" /></Link>
+                                <Link className="btn btn-sm-square btn-primary ms-2" to="/"><i className="fab fa-facebook-f" /></Link>
+                                <Link className="btn btn-sm-square btn-primary ms-2" to="/"><i className="fab fa-twitter" /></Link>
+                                <Link className="btn btn-sm-square btn-primary ms-2" to="/"><i className="fab fa-linkedin-in" /></Link>
+                                <Link className="btn btn-sm-square btn-primary ms-2" to="/"><i className="fab fa-instagram" /></Link>
                             </div>
                         </div>
                     </nav>
