@@ -15,6 +15,8 @@ import CallUs from './pages/CallUs'
 import PrivacyPolicy from './pages/PrivacyPolicy'
 import Terms from './pages/Terms'
 import Sitemap from './pages/Sitemap'
+import CategoryPage from './pages/CategoryPage'
+import ECommerce from './pages/ECommerce'
 
 import NotFound from "./pages/NotFound";
 
@@ -35,10 +37,12 @@ function ChangeApp() {
                     <Route path="team" element={<Team />}></Route>
                     <Route path="testimonial" element={<Testimonial />}></Route>
                     <Route path="blogs" element={<Blogs />}></Route>
+                    <Route path="ecommerce" element={<ECommerce />}></Route>
                     <Route path="call-us" element={<CallUs />}></Route>
                     <Route path="privacy" element={<PrivacyPolicy />}></Route>
                     <Route path="terms" element={<Terms />}></Route>
                     <Route path="sitemap" element={<Sitemap />}></Route>
+                        <Route path="category/:slug" element={<CategoryPage />}></Route>
                     <Route path="*" element={<NotFound />}></Route>
                 </Route>
             </Routes>

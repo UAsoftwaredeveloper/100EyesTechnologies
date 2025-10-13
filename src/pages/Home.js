@@ -1,53 +1,32 @@
-import React from 'react'
+import React, { useState } from 'react'
+import { Link } from 'react-router-dom'
 
 export default function Home() {
+    const [apptName, setApptName] = useState('')
+    const [apptEmail, setApptEmail] = useState('')
+    const [apptMobile, setApptMobile] = useState('')
+    const [apptService, setApptService] = useState('E-Commerce Solution')
+    const [apptMessage, setApptMessage] = useState('')
+    const [apptConsent, setApptConsent] = useState(false)
+
+    function handleAppointmentSubmit(e) {
+        e.preventDefault()
+        if (!apptConsent) {
+            alert('Please read and accept the Privacy Policy and Terms & Conditions before submitting.')
+            return
+        }
+
+        const to = '100eyestechnologies@gmail.com'
+        const subject = `Appointment request from ${apptName || apptEmail}`
+        const body = `Name: ${apptName}\nEmail: ${apptEmail}\nMobile: ${apptMobile}\nService: ${apptService}\n\nMessage:\n${apptMessage}`
+        const mailto = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
+        window.location.href = mailto
+    }
+
     return (
         <>
             <div>
-                {/* Carousel Start */}
-                <div className="container-fluid header-carousel px-0 mb-5">
-                    <div id="header-carousel" className="carousel slide carousel-fade" data-bs-ride="carousel">
-                        <div className="carousel-inner">
-                            <div className="carousel-item active">
-                                <img className="w-100" src="img/carousel-1.jpg" alt="Image" />
-                                <div className="carousel-caption">
-                                    <div className="container">
-                                        <div className="row justify-content-start">
-                                            <div className="col-lg-7 text-start">
-                                                <h1 className="display-1 text-white animated slideInRight mb-3">Award Winning Laboratory Center</h1>
-                                                <p className="mb-5 animated slideInRight">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue, iaculis id elit eget, ultrices pulvinar tortor. Quisque vel lorem porttitor, malesuada arcu quis, fringilla risus.</p>
-                                                <a href className="btn btn-primary py-3 px-5 animated slideInRight">Explore More</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="carousel-item">
-                                <img className="w-100" src="img/carousel-2.jpg" alt="Image" />
-                                <div className="carousel-caption">
-                                    <div className="container">
-                                        <div className="row justify-content-end">
-                                            <div className="col-lg-7 text-end">
-                                                <h1 className="display-1 text-white animated slideInLeft mb-3">Expet Doctors &amp; Lab Assistants</h1>
-                                                <p className="mb-5 animated slideInLeft">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue, iaculis id elit eget, ultrices pulvinar tortor. Quisque vel lorem porttitor, malesuada arcu quis, fringilla risus.</p>
-                                                <a href className="btn btn-primary py-3 px-5 animated slideInLeft">Explore More</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <button className="carousel-control-prev" type="button" data-bs-target="#header-carousel" data-bs-slide="prev">
-                            <span className="carousel-control-prev-icon" aria-hidden="true" />
-                            <span className="visually-hidden">Previous</span>
-                        </button>
-                        <button className="carousel-control-next" type="button" data-bs-target="#header-carousel" data-bs-slide="next">
-                            <span className="carousel-control-next-icon" aria-hidden="true" />
-                            <span className="visually-hidden">Next</span>
-                        </button>
-                    </div>
-                </div>
-                {/* Carousel End */}
+
                 {/* About Start */}
                 <div className="container-fluid py-5">
                     <div className="container">
@@ -241,8 +220,9 @@ export default function Home() {
                 <div className="container-fluid container-service py-5">
                     <div className="container pt-5">
                         <div className="text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style={{ maxWidth: 600 }}>
-                            <h1 className="display-6 mb-3">Reliable &amp; High-Quality Laboratory Service</h1>
-                            <p className="mb-5">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue, iaculis id elit eget, ultrices pulvinar tortor.</p>
+                            <h1 className="display-6 mb-3">Reliable &amp; High-Quality SAAS Engineering Service</h1>
+                            <p className="mb-5">Delivering software solutions you can trust, built with precision and performance.
+                                High-quality engineering that turns ideas into scalable, reliable products.</p>
                         </div>
                         <div className="row g-4">
                             <div className="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
@@ -250,9 +230,10 @@ export default function Home() {
                                     <div className="icon-box-primary mb-4">
                                         <i className="bi bi-heart-pulse text-dark" />
                                     </div>
-                                    <h5 className="mb-3">Pathology Testing</h5>
-                                    <p className="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue.</p>
-                                    <a className="btn btn-light px-3" href>Read More<i className="bi bi-chevron-double-right ms-1" /></a>
+                                    <h5 className="mb-3">E-Commerce development</h5>
+                                    <p className="mb-4">Empowering businesses of all sizes with e-commerce platforms that scale seamlessly.
+From startups to enterprises, we deliver solutions that convert clicks into customers</p>
+                                    <Link className="btn btn-light px-3" to="ecommerce">Read More<i className="bi bi-chevron-double-right ms-1" /></Link>
                                 </div>
                             </div>
                             <div className="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
@@ -335,15 +316,19 @@ export default function Home() {
                         <div className="row g-5">
                             <div className="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
                                 <h1 className="display-6 mb-4">We Ensure You Will Always Get The Best Result</h1>
-                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue, iaculis id elit eget, ultrices pulvinar tortor. Quisque vel lorem porttitor, malesuada arcu quis, fringilla risus. Pellentesque eu consequat augue.</p>
-                                <p className="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue, iaculis id elit eget, ultrices pulvinar tortor.</p>
+                                <p>At 100Eyes Technologies, we don’t just deliver projects — we craft outcomes.
+Our vision-powered approach ensures innovation, precision, and performance in every line of code.
+Because when excellence is the goal, the best result isn’t a promise — it’s our standard.
+✨ We Ensure You Will Always Get The Best Result.</p>
+                                <p className="mb-4">Every idea deserves the right execution — that’s where 100Eyes Technologies comes in.
+We merge creativity, technology, and data-driven strategy to build experiences that perform beyond expectations</p>
                                 <div className="d-flex align-items-start wow fadeIn" data-wow-delay="0.3s">
                                     <div className="icon-box-primary">
                                         <i className="bi bi-geo-alt text-dark fs-1" />
                                     </div>
                                     <div className="ms-3">
                                         <h5>Office Address</h5>
-                                        <span>123 Street, New York, USA</span>
+                                        <span>392, J BLK, Street 1, Kushak Road 2, Swaroop Nagar, Delhi, India</span>
                                     </div>
                                 </div>
                                 <hr />
@@ -353,52 +338,63 @@ export default function Home() {
                                     </div>
                                     <div className="ms-3">
                                         <h5>Office Time</h5>
-                                        <span>Mon-Sat 09am-5pm, Sun Closed</span>
+                                        <span>Mon-Sat 10am-10pm, Sun Closed</span>
                                     </div>
                                 </div>
                             </div>
                             <div className="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
                                 <h2 className="mb-4">Online Appoinment</h2>
-                                <div className="row g-3">
+                                <form onSubmit={handleAppointmentSubmit} className="row g-3">
                                     <div className="col-sm-6">
                                         <div className="form-floating">
-                                            <input type="text" className="form-control" id="name" placeholder="Your Name" />
+                                            <input value={apptName} onChange={(e) => setApptName(e.target.value)} type="text" className="form-control" id="name" placeholder="Your Name" />
                                             <label htmlFor="name">Your Name</label>
                                         </div>
                                     </div>
                                     <div className="col-sm-6">
                                         <div className="form-floating">
-                                            <input type="email" className="form-control" id="mail" placeholder="Your Email" />
+                                            <input value={apptEmail} onChange={(e) => setApptEmail(e.target.value)} type="email" className="form-control" id="mail" placeholder="Your Email" />
                                             <label htmlFor="mail">Your Email</label>
                                         </div>
                                     </div>
                                     <div className="col-sm-6">
                                         <div className="form-floating">
-                                            <input type="text" className="form-control" id="mobile" placeholder="Your Mobile" />
+                                            <input value={apptMobile} onChange={(e) => setApptMobile(e.target.value)} type="text" className="form-control" id="mobile" placeholder="Your Mobile" />
                                             <label htmlFor="mobile">Your Mobile</label>
                                         </div>
                                     </div>
                                     <div className="col-sm-6">
                                         <div className="form-floating">
-                                            <select className="form-select" id="service">
-                                                <option selected>Pathology Testing</option>
-                                                <option value>Microbiology Tests</option>
-                                                <option value>Biochemistry Tests</option>
-                                                <option value>Histopatology Tests</option>
+                                            <select value={apptService} onChange={(e) => setApptService(e.target.value)} className="form-select" id="service">
+                                                <option>E-Commerce Solution</option>
+                                                <option>Enterprise Software & Web Solutions</option>
+                                                <option>Travel Technology system</option>
+                                                <option>Content Management System</option>
+                                                <option>Custom Software/Web Solution</option>
+                                                <option>Digital Promotion</option>
+                                                <option>Dev Resources</option>
                                             </select>
                                             <label htmlFor="service">Choose A Service</label>
                                         </div>
                                     </div>
                                     <div className="col-12">
                                         <div className="form-floating">
-                                            <textarea className="form-control" placeholder="Leave a message here" id="message" style={{ height: 130 }} defaultValue={""} />
+                                            <textarea value={apptMessage} onChange={(e) => setApptMessage(e.target.value)} className="form-control" placeholder="Leave a message here" id="message" style={{ height: 130 }} defaultValue={""} />
                                             <label htmlFor="message">Message</label>
+                                        </div>
+                                    </div>
+                                    <div className="col-12">
+                                        <div className="form-check">
+                                            <input checked={apptConsent} onChange={(e) => setApptConsent(e.target.checked)} className="form-check-input" type="checkbox" id="consent" />
+                                            <label className="form-check-label" htmlFor="consent">
+                                                I have read and agree to the <Link to="/privacy-policy">Privacy Policy</Link> and <Link to="/terms">Terms &amp; Conditions</Link>.
+                                            </label>
                                         </div>
                                     </div>
                                     <div className="col-12 text-center">
                                         <button className="btn btn-primary w-100 py-3" type="submit">Submit Now</button>
                                     </div>
-                                </div>
+                                </form>
                             </div>
                         </div>
                     </div>

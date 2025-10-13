@@ -1,5 +1,6 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
+import socialLinks from '../../config/socialLinks'
 
 export default function Top() {
     return (
@@ -21,10 +22,10 @@ export default function Top() {
                             
                         </div>
                         <div className="d-flex align-items-center">
-                            <Link className="me-3 text-dark" to="/" aria-label="facebook"><i className="fab fa-facebook-f" /></Link>
-                            <Link className="me-3 text-dark" to="/" aria-label="twitter"><i className="fab fa-twitter" /></Link>
-                            <Link className="me-3 text-dark" to="/" aria-label="linkedin"><i className="fab fa-linkedin-in" /></Link>
-                            <Link className="text-dark" to="/" aria-label="instagram"><i className="fab fa-instagram" /></Link>
+                            <a className="me-3 text-dark" href={socialLinks.facebook} target="_blank" rel="noopener noreferrer" aria-label="facebook"><i className="fab fa-facebook-f" /></a>
+                            <a className="me-3 text-dark" href={socialLinks.twitter} target="_blank" rel="noopener noreferrer" aria-label="twitter"><i className="fab fa-twitter" /></a>
+                            <a className="me-3 text-dark" href={socialLinks.linkedin} target="_blank" rel="noopener noreferrer" aria-label="linkedin"><i className="fab fa-linkedin-in" /></a>
+                            <a className="text-dark" href={socialLinks.instagram} target="_blank" rel="noopener noreferrer" aria-label="instagram"><i className="fab fa-instagram" /></a>
                         </div>
                     </div>
                 </div>

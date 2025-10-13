@@ -2,6 +2,8 @@ import React from 'react'
 import { Link, Outlet } from 'react-router-dom'
 import Menu from './Menu'
 import Top from './Top'
+import PageBanner from '../../components/PageBanner'
+import socialLinks from '../../config/socialLinks'
 
 export default function Layout() {
     return (
@@ -9,6 +11,7 @@ export default function Layout() {
             
             <Top />
             <Menu />
+            <PageBanner />
             <Outlet />
             <div className="container-fluid footer position-relative bg-dark text-white-50 py-5 wow fadeIn" data-wow-delay="0.1s">
                 <div className="container">
@@ -22,10 +25,10 @@ export default function Layout() {
                             <p><i className="fa fa-phone-alt me-2" />+91 98765 43210</p>
                             <p><i className="fa fa-envelope me-2" />contact@100eyestech.com</p>
                             <div className="d-flex mt-4">
-                                <Link className="btn btn-lg-square btn-primary me-2" to="/blogs"><i className="fab fa-twitter" /></Link>
-                                <Link className="btn btn-lg-square btn-primary me-2" to="/about-us"><i className="fab fa-facebook-f" /></Link>
-                                <Link className="btn btn-lg-square btn-primary me-2" to="/service"><i className="fab fa-linkedin-in" /></Link>
-                                <Link className="btn btn-lg-square btn-primary me-2" to="/contact-us"><i className="fab fa-instagram" /></Link>
+                                <a className="btn btn-lg-square btn-primary me-2" href={socialLinks.twitter} target="_blank" rel="noopener noreferrer"><i className="fab fa-twitter" /></a>
+                                <a className="btn btn-lg-square btn-primary me-2" href={socialLinks.facebook} target="_blank" rel="noopener noreferrer"><i className="fab fa-facebook-f" /></a>
+                                <a className="btn btn-lg-square btn-primary me-2" href={socialLinks.linkedin} target="_blank" rel="noopener noreferrer"><i className="fab fa-linkedin-in" /></a>
+                                <a className="btn btn-lg-square btn-primary me-2" href={socialLinks.instagram} target="_blank" rel="noopener noreferrer"><i className="fab fa-instagram" /></a>
                             </div>
                         </div>
                         <div className="col-lg-6 ps-lg-5">

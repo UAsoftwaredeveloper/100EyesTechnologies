@@ -1,5 +1,6 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
+import socialLinks from '../../config/socialLinks'
 
 export default function Menu() {
     return (
@@ -24,10 +25,10 @@ export default function Menu() {
                                 <Link to="call-us" className="nav-item nav-link">Call Us</Link>
                             </div>
                             <div className="ms-auto d-none d-lg-flex">
-                                <Link className="btn btn-sm-square btn-primary ms-2" to="/"><i className="fab fa-facebook-f" /></Link>
-                                <Link className="btn btn-sm-square btn-primary ms-2" to="/"><i className="fab fa-twitter" /></Link>
-                                <Link className="btn btn-sm-square btn-primary ms-2" to="/"><i className="fab fa-linkedin-in" /></Link>
-                                <Link className="btn btn-sm-square btn-primary ms-2" to="/"><i className="fab fa-instagram" /></Link>
+                                <a className="btn btn-sm-square btn-primary ms-2" href={socialLinks.facebook} target="_blank" rel="noopener noreferrer"><i className="fab fa-facebook-f" /></a>
+                                <a className="btn btn-sm-square btn-primary ms-2" href={socialLinks.twitter} target="_blank" rel="noopener noreferrer"><i className="fab fa-twitter" /></a>
+                                <a className="btn btn-sm-square btn-primary ms-2" href={socialLinks.linkedin} target="_blank" rel="noopener noreferrer"><i className="fab fa-linkedin-in" /></a>
+                                <a className="btn btn-sm-square btn-primary ms-2" href={socialLinks.instagram} target="_blank" rel="noopener noreferrer"><i className="fab fa-instagram" /></a>
                             </div>
                         </div>
                     </nav>
