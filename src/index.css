@@ -6,7 +6,10 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
-
+     #root{
+                    margin: 0;
+                }
+            
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
@@ -29,6 +32,11 @@ code {
   display: flex;
   align-items: center;
   z-index: 1020;
+}
+/* Focus outline styles for skip link and general focus states */
+a:focus, button:focus, input:focus {
+  outline: 2px solid #005fcc; /* Change to desired color */
+  outline-offset: 2px; /* Adjust offset as needed */
 }
 
 /* ensure sticky navbar sits below the topbar to avoid overlap */

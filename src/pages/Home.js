@@ -1,7 +1,7 @@
-import React, { useState } from 'react'
+import React, { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
 
-export default function Home() {
+function Home() {
     const [apptName, setApptName] = useState('')
     const [apptEmail, setApptEmail] = useState('')
     const [apptMobile, setApptMobile] = useState('')
@@ -34,45 +34,45 @@ export default function Home() {
                             <div className="col-lg-6 wow fadeIn" data-wow-delay="0.1s">
                                 <div className="row g-0">
                                     <div className="col-6">
-                                        <img className="img-fluid" src="img/about-1.jpg" />
+                                    <img className="img-fluid" src="img/banner 4.png" alt="100Eyes banner graphic" />
                                     </div>
                                     <div className="col-6">
-                                        <img className="img-fluid" src="img/about-2.jpg" />
+                                    <img className="img-fluid" src="img/ecommerce banner.png" alt="E-commerce solutions banner" />
                                     </div>
                                     <div className="col-6">
-                                        <img className="img-fluid" src="img/about-3.jpg" />
+                                    <img className="img-fluid" src="img/unnamed.jpg" alt="Decorative graphic" />
                                     </div>
                                     <div className="col-6">
                                         <div className="bg-primary w-100 h-100 mt-n5 ms-n5 d-flex flex-column align-items-center justify-content-center">
                                             <div className="icon-box-light">
                                                 <i className="bi bi-award text-dark" />
                                             </div>
-                                            <h1 className="display-1 text-white mb-0" data-toggle="counter-up">25</h1>
+                                            <h1 className="display-1 text-white mb-0" data-toggle="counter-up">10</h1>
                                             <small className="fs-5 text-white">Years Experience</small>
                                         </div>
                                     </div>
                                 </div>
                             </div>
                             <div className="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
-                                <h1 className="display-6 mb-4">Trusted Lab Experts and Latest Lab Technologies</h1>
-                                <p className="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue, iaculis id elit eget, ultrices pulvinar tortor. Quisque vel lorem porttitor, malesuada arcu quis, fringilla risus. Pellentesque eu consequat augue.</p>
+                                <h1 className="display-6 mb-4">Trusted Expertise. Proven Technology. Future-Ready SaaS Solutions.</h1>
+                                <p className="mb-4">With a commitment to quality and innovation, we deliver secure, scalable, and intelligent solutions designed for enterprise-level performance.</p>
                                 <div className="row g-4 g-sm-5 justify-content-center">
                                     <div className="col-sm-6">
                                         <div className="about-fact btn-square flex-column rounded-circle bg-primary ms-sm-auto">
-                                            <p className="text-white mb-0">Awards Winning</p>
-                                            <h1 className="text-white mb-0" data-toggle="counter-up">9999</h1>
+                                            <p className="text-white mb-0">Next-Gen Innovations</p>
+                                            <h1 className="text-white mb-0" data-toggle="counter-up">2050</h1>
                                         </div>
                                     </div>
                                     <div className="col-sm-6 text-start">
                                         <div className="about-fact btn-square flex-column rounded-circle bg-secondary me-sm-auto">
-                                            <p className="text-white mb-0">Complete Cases</p>
-                                            <h1 className="text-white mb-0" data-toggle="counter-up">9999</h1>
+                                            <p className="text-white mb-0">Powering Future</p>
+                                            <h1 className="text-white mb-0" data-toggle="counter-up">2025</h1>
                                         </div>
                                     </div>
                                     <div className="col-sm-6">
                                         <div className="about-fact mt-n130 btn-square flex-column rounded-circle bg-dark mx-sm-auto">
-                                            <p className="text-white mb-0">Happy Clients</p>
-                                            <h1 className="text-white mb-0" data-toggle="counter-up">9999</h1>
+                                            <p className="text-white mb-0">Bridging Trust</p>
+                                            <h1 className="text-white mb-0" data-toggle="counter-up">2014-</h1>
                                         </div>
                                     </div>
                                 </div>
@@ -90,8 +90,8 @@ export default function Home() {
                                     <div className="icon-box-primary mb-4">
                                         <i className="bi bi-award text-dark" />
                                     </div>
-                                    <h5 className="mb-3">Award Winning</h5>
-                                    <p className="mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue.</p>
+                                    <h5 className="mb-3">Next-Gen SaaS Innovations</h5>
+                                    <p className="mb-0">Transform your digital ecosystem with technology leaders who understand innovation, performance, and reliability.</p>
                                 </div>
                             </div>
                             <div className="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.3s">
@@ -99,8 +99,8 @@ export default function Home() {
                                     <div className="icon-box-primary mb-4">
                                         <i className="bi bi-people text-dark" />
                                     </div>
-                                    <h5 className="mb-3">Expet Doctors</h5>
-                                    <p className="mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue.</p>
+                                    <h5 className="mb-3">Powering the Future</h5>
+                                    <p className="mb-0">From strategy to execution, we help organizations innovate faster and operate smarter using the latest SaaS technologies.</p>
                                 </div>
                             </div>
                             <div className="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.5s">
@@ -108,8 +108,8 @@ export default function Home() {
                                     <div className="icon-box-primary mb-4">
                                         <i className="bi bi-cash-coin text-dark" />
                                     </div>
-                                    <h5 className="mb-3">Fair Prices</h5>
-                                    <p className="mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue.</p>
+                                    <h5 className="mb-3">Bridging Trust</h5>
+                                    <p className="mb-0">We bring visionary tech leadership and the newest SaaS capabilities to redefine how businesses scale, adapt, and thrive.</p>
                                 </div>
                             </div>
                             <div className="col-md-6 col-lg-3 wow fadeIn" data-wow-delay="0.7s">
@@ -117,8 +117,8 @@ export default function Home() {
                                     <div className="icon-box-primary mb-4">
                                         <i className="bi bi-headphones text-dark" />
                                     </div>
-                                    <h5 className="mb-3">24/7 Support</h5>
-                                    <p className="mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue.</p>
+                                    <h5 className="mb-3">10/7 Support</h5>
+                                    <p className="mb-0">We believe consistent effort needs balanced relief, because just like you, every professional deserves time to recharge. With us, you get a partner who values both your success and your peace of mind</p>
                                 </div>
                             </div>
                         </div>
@@ -131,22 +131,22 @@ export default function Home() {
                         <div className="row g-0">
                             <div className="col-lg-6 pt-lg-5">
                                 <div className="bg-white p-5 mt-lg-5">
-                                    <h1 className="display-6 mb-4 wow fadeIn" data-wow-delay="0.3s">The Best Medical Test &amp; Laboratory Solution</h1>
-                                    <p className="mb-4 wow fadeIn" data-wow-delay="0.4s">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue, iaculis id elit eget, ultrices pulvinar tortor. Quisque vel lorem porttitor, malesuada arcu quis, fringilla risus. Pellentesque eu consequat augue.</p>
+                                    <h1 className="display-6 mb-4 wow fadeIn" data-wow-delay="0.3s">Leaders in Best Software & Web Solutions</h1>
+                                    <p className="mb-4 wow fadeIn" data-wow-delay="0.4s">At 100Eyes Technologies, we don’t just build software — we create intelligent digital ecosystems that empower businesses to perform at their best. Our team blends innovation, precision, and reliability to deliver web and software solutions that stand apart in quality and performance. With a commitment to excellence.</p>
                                     <div className="row g-5 pt-2 mb-5">
                                         <div className="col-sm-6 wow fadeIn" data-wow-delay="0.3s">
                                             <div className="icon-box-primary mb-4">
                                                 <i className="bi bi-person-plus text-dark" />
                                             </div>
-                                            <h5 className="mb-3">Experience Doctors</h5>
-                                            <span>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</span>
+                                            <h5 className="mb-3">Experienced Technology Experts</h5>
+                                            <span>With years of proven experience, we bring deep technical expertise, strategic insight, and innovative thinking to every project.</span>
                                         </div>
                                         <div className="col-sm-6 wow fadeIn" data-wow-delay="0.4s">
                                             <div className="icon-box-primary mb-4">
                                                 <i className="bi bi-check-all text-dark" />
                                             </div>
-                                            <h5 className="mb-3">Advanced Microscopy</h5>
-                                            <span>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</span>
+                                            <h5 className="mb-3">Security Trends Shaping the Future</h5>
+                                            <span>In a world of evolving digital threats, staying ahead means staying informed. We continuously monitor emerging security trends.</span>
                                         </div>
                                     </div>
                                     <a className="btn btn-primary py-3 px-5 wow fadeIn" data-wow-delay="0.5s" href>Explore More</a>
@@ -165,11 +165,11 @@ export default function Home() {
                                         <div className="bg-primary p-5">
                                             <div className="experience mb-4 wow fadeIn" data-wow-delay="0.3s">
                                                 <div className="d-flex justify-content-between mb-2">
-                                                    <span className="text-white">Sample Preparation</span>
-                                                    <span className="text-white">90%</span>
+                                                    <span className="text-white">Analysis & Design</span>
+                                                    <span className="text-white">92%</span>
                                                 </div>
                                                 <div className="progress">
-                                                    <div className="progress-bar bg-dark" role="progressbar" aria-valuenow={90} aria-valuemin={0} aria-valuemax={100} />
+                                                    <div className="progress-bar bg-dark" role="progressbar" aria-valuenow={92} aria-valuemin={0} aria-valuemax={100} />
                                                 </div>
                                             </div>
                                             <div className="experience mb-4 wow fadeIn" data-wow-delay="0.4s">
@@ -183,11 +183,11 @@ export default function Home() {
                                             </div>
                                             <div className="experience mb-0 wow fadeIn" data-wow-delay="0.5s">
                                                 <div className="d-flex justify-content-between mb-2">
-                                                    <span className="text-white">Lab Equipments</span>
-                                                    <span className="text-white">90%</span>
+                                                    <span className="text-white">Delivery commitments</span>
+                                                    <span className="text-white">100%</span>
                                                 </div>
                                                 <div className="progress">
-                                                    <div className="progress-bar bg-dark" role="progressbar" aria-valuenow={90} aria-valuemin={0} aria-valuemax={100} />
+                                                    <div className="progress-bar bg-dark" role="progressbar" aria-valuenow={100} aria-valuemin={0} aria-valuemax={100} />
                                                 </div>
                                             </div>
                                         </div>
@@ -209,7 +209,7 @@ export default function Home() {
                             <div className="modal-body">
                                 {/* 16:9 aspect ratio */}
                                 <div className="ratio ratio-16x9">
-                                    <iframe className="embed-responsive-item" src id="video" allowFullScreen allowscriptaccess="always" allow="autoplay" />
+                                        <iframe className="embed-responsive-item" id="video" title="Intro video" src="" allowFullScreen allowscriptaccess="always" allow="autoplay" />
                                 </div>
                             </div>
                         </div>
@@ -217,99 +217,105 @@ export default function Home() {
                 </div>
                 {/* Video Modal End */}
                 {/* Service Start */}
-                <div className="container-fluid container-service py-5">
-                    <div className="container pt-5">
-                        <div className="text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style={{ maxWidth: 600 }}>
-                            <h1 className="display-6 mb-3">Reliable &amp; High-Quality SAAS Engineering Service</h1>
-                            <p className="mb-5">Delivering software solutions you can trust, built with precision and performance.
-                                High-quality engineering that turns ideas into scalable, reliable products.</p>
-                        </div>
-                        <div className="row g-4">
-                            <div className="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-                                <div className="service-item">
-                                    <div className="icon-box-primary mb-4">
-                                        <i className="bi bi-heart-pulse text-dark" />
+                                <div className="container-fluid container-service py-5">
+                                    <div className="container pt-5">
+                                        <div className="text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style={{ maxWidth: 600 }}>
+                                            <h1 className="display-6 mb-3">Reliable &amp; High-Quality Software Engineering Service</h1>
+                                            <p className="mb-5">Delivering software solutions you can trust, built with precision and performance.
+                                                High-quality engineering that turns ideas into scalable, reliable products.</p>
+                                        </div>
+                                        <div className="row g-4">
+                                            <div className="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                                                <div className="service-item">
+                                                    <div className="icon-box-primary mb-4">
+                                                        <i className="bi bi-heart-pulse text-dark" />
+                                                    </div>
+                                                    <h5 className="mb-3">E-Commerce development</h5>
+                                                    <p className="mb-4">
+                                                        Ready to Use & Customizable
+                                                        Web, Android &amp; iOS App
+                                                        <br />
+                                                        We design and develop robust web applications and mobile apps for Android and iOS, tailored to your business needs. Our solutions ensure seamless user experiences, high performance, and future-ready scalability—empowering your business to reach customers everywhere.
+                                                    </p>
+
+                                                    <Link className="btn btn-light px-3" to="ecommerce">Read More<i className="bi bi-chevron-double-right ms-1" /></Link>
+                                                </div>
+                                            </div>
+                                            <div className="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                                                <div className="service-item">
+                                                    <div className="icon-box-primary mb-4">
+                                                        <i className="bi bi-lungs text-dark" />
+                                                    </div>
+                                                    <h5 className="mb-3">Content Management</h5>
+                                                    <p className="mb-4">Managing Content Day-to-day update is a refershing the organs of organizations, without organisation seems dull.
+                                                        <br />
+                                                        this is why we are here to help you out with our best services.
+                                                        include: Mangemment system, Website content add/update, SEO, Digital marketing Update.
+                                                    </p>
+                                                    <a className="btn btn-light px-3" href>Read More<i className="bi bi-chevron-double-right ms-1" /></a>
+                                                </div>
+                                            </div>
+                                            <div className="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                                                <div className="service-item">
+                                                    <div className="icon-box-primary mb-4">
+                                                        <i className="bi bi-virus text-dark" />
+                                                    </div>
+                                                    <h5 className="mb-3">Business & Enterprise Automation</h5>
+                                                    <p className="mb-4">Prevent trees cause by high volume use paper to maintain records.
+                                                        <br />
+                                                        We are here to help you out with our best services.
+                                                        include: Custome software, Enterprise software, Automation software.
+                                                        <br />
+                                                        bring your business to next level.
+                                                    </p>
+                                                    <a className="btn btn-light px-3" href>Read More<i className="bi bi-chevron-double-right ms-1" /></a>
+                                                </div>
+                                            </div>
+                                            <div className="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.7s">
+                                                <div className="service-item">
+                                                    <div className="icon-box-primary mb-4">
+                                                        <i className="bi bi-capsule-pill text-dark" />
+                                                    </div>
+                                                    <h5 className="mb-3">CRMs</h5>
+                                                    <p className="mb-4">Dose to maintain your relation provide best services to your customer super fast and secured CRM system.
+                                                        <br />
+                                                        We are here to help you out with our best services.
+                                                        include: Custome CRM, Enterprise CRM, Automation CRM.
+                                                        <br />
+                                                        Take your customer relationships to the next level with our advanced CRM solutions. We offer seamless integration, automation, and analytics to help you manage leads, track interactions, and deliver personalized experiences. Whether you're a startup or an enterprise, our CRM systems are designed to scale with your business and empower your team to build lasting connections.
+                                                    </p>
+                                                    <a className="btn btn-light px-3" href>Read More<i className="bi bi-chevron-double-right ms-1" /></a>
+                                                </div>
+                                            </div>
+                                            <div className="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                                                <div className="service-item">
+                                                    <div className="icon-box-primary mb-4">
+                                                        <i className="bi bi-capsule text-dark" />
+                                                    </div>
+                                                    <h5 className="mb-3">Digital Promotions</h5>
+                                                    <p className="mb-4">
+                                                        Give your business a daily dose of digital vitality with 100Eyes Technologies. Our Digital Promotion services are the energy shot your brand needs—fueling visibility, engagement, and growth across every online channel. From targeted campaigns to creative content, we blend strategy and innovation to ensure your business stands out and thrives in the digital world. Experience the power of a promotion partner that delivers results as reliably as your morning boost.
+                                                    </p>
+                                                    <a className="btn btn-light px-3" href>Read More<i className="bi bi-chevron-double-right ms-1" /></a>
+                                                </div>
+                                            </div>
+                                            <div className="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                                                <div className="service-item">
+                                                    <div className="icon-box-primary mb-4">
+                                                        <i className="bi bi-prescription2 text-dark" />
+                                                    </div>
+                                                    <h5 className="mb-3">Resource on payroll</h5>
+                                                    <p className="mb-4">At 100Eyes Technologies, we offer skilled technology resources on payroll to help businesses scale faster with reliable, full-time professionals. Our model allows companies to access top-tier IT talent — including developers, designers, project managers, and QA experts — without the challenges of direct hiring.
+                                                        <br />
+                                                       We combine expertise, accountability, and flexibility to empower businesses with the right technical talent at the right time. Whether you need to expand your in-house team or build a new one from scratch.
+                                                    </p>
+                                                    <a className="btn btn-light px-3" href>Read More<i className="bi bi-chevron-double-right ms-1" /></a>
+                                                </div>
+                                            </div>
+                                        </div>
                                     </div>
-                                    <h5 className="mb-3">E-Commerce development</h5>
-                                    <p className="mb-4">Empowering businesses of all sizes with e-commerce platforms that scale seamlessly.
-From startups to enterprises, we deliver solutions that convert clicks into customers</p>
-                                    <Link className="btn btn-light px-3" to="ecommerce">Read More<i className="bi bi-chevron-double-right ms-1" /></Link>
                                 </div>
-                            </div>
-                            <div className="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-                                <div className="service-item">
-                                    <div className="icon-box-primary mb-4">
-                                        <i className="bi bi-lungs text-dark" />
-                                    </div>
-                                    <h5 className="mb-3">Microbiology Tests</h5>
-                                    <p className="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue.</p>
-                                    <a className="btn btn-light px-3" href>Read More<i className="bi bi-chevron-double-right ms-1" /></a>
-                                </div>
-                            </div>
-                            <div className="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-                                <div className="service-item">
-                                    <div className="icon-box-primary mb-4">
-                                        <i className="bi bi-virus text-dark" />
-                                    </div>
-                                    <h5 className="mb-3">Biochemistry Tests</h5>
-                                    <p className="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue.</p>
-                                    <a className="btn btn-light px-3" href>Read More<i className="bi bi-chevron-double-right ms-1" /></a>
-                                </div>
-                            </div>
-                            <div className="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.7s">
-                                <div className="service-item">
-                                    <div className="icon-box-primary mb-4">
-                                        <i className="bi bi-capsule-pill text-dark" />
-                                    </div>
-                                    <h5 className="mb-3">Histopatology Tests</h5>
-                                    <p className="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue.</p>
-                                    <a className="btn btn-light px-3" href>Read More<i className="bi bi-chevron-double-right ms-1" /></a>
-                                </div>
-                            </div>
-                            <div className="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-                                <div className="service-item">
-                                    <div className="icon-box-primary mb-4">
-                                        <i className="bi bi-capsule text-dark" />
-                                    </div>
-                                    <h5 className="mb-3">Urine Tests</h5>
-                                    <p className="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue.</p>
-                                    <a className="btn btn-light px-3" href>Read More<i className="bi bi-chevron-double-right ms-1" /></a>
-                                </div>
-                            </div>
-                            <div className="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-                                <div className="service-item">
-                                    <div className="icon-box-primary mb-4">
-                                        <i className="bi bi-prescription2 text-dark" />
-                                    </div>
-                                    <h5 className="mb-3">Blood Tests</h5>
-                                    <p className="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue.</p>
-                                    <a className="btn btn-light px-3" href>Read More<i className="bi bi-chevron-double-right ms-1" /></a>
-                                </div>
-                            </div>
-                            <div className="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-                                <div className="service-item">
-                                    <div className="icon-box-primary mb-4">
-                                        <i className="bi bi-clipboard2-pulse text-dark" />
-                                    </div>
-                                    <h5 className="mb-3">Fever Tests</h5>
-                                    <p className="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue.</p>
-                                    <a className="btn btn-light px-3" href>Read More<i className="bi bi-chevron-double-right ms-1" /></a>
-                                </div>
-                            </div>
-                            <div className="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.7s">
-                                <div className="service-item">
-                                    <div className="icon-box-primary mb-4">
-                                        <i className="bi bi-file-medical text-dark" />
-                                    </div>
-                                    <h5 className="mb-3">Allergy Tests</h5>
-                                    <p className="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue.</p>
-                                    <a className="btn btn-light px-3" href>Read More<i className="bi bi-chevron-double-right ms-1" /></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                {/* Service End */}
+                                {/* Service End */}
                 {/* Appoinment Start */}
                 <div className="container-fluid py-5">
                     <div className="container">
@@ -401,7 +407,7 @@ We merge creativity, technology, and data-driven strategy to build experiences t
                 </div>
                 {/* Appoinment Start */}
                 {/* Team Start */}
-                <div className="container-fluid container-team py-5">
+                <div className="container-fluid container-team py-5 d-none">
                     <div className="container pb-5">
                         <div className="row g-5 align-items-center mb-5">
                             <div className="col-md-6 wow fadeIn" data-wow-delay="0.3s">
@@ -500,8 +506,8 @@ We merge creativity, technology, and data-driven strategy to build experiences t
                     <div className="container pt-5">
                         <div className="row gy-5 gx-0">
                             <div className="col-lg-6 pe-lg-5 wow fadeIn" data-wow-delay="0.3s">
-                                <h1 className="display-6 text-white mb-4">What Clients Say About Our Lab Services!</h1>
-                                <p className="text-white mb-5">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue, iaculis id elit eget, ultrices pulvinar tortor.</p>
+                                <h1 className="display-6 text-white mb-4">What Clients Say About Our Services!</h1>
+                                <p className="text-white mb-5">At 100Eyes Technologies, we take pride in long-term partnerships built on reliability and results. Our clients appreciate our professional approach, technical expertise, and the measurable impact our solutions bring to their business.</p>
                                 <a href className="btn btn-primary py-3 px-5">More Testimonials</a>
                             </div>
                             <div className="col-lg-6 mb-n5 wow fadeIn" data-wow-delay="0.5s">
@@ -511,12 +517,12 @@ We merge creativity, technology, and data-driven strategy to build experiences t
                                             <div className="icon-box-primary mb-4">
                                                 <i className="bi bi-chat-left-quote text-dark" />
                                             </div>
-                                            <p className="fs-5 mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue, iaculis id elit eget, ultrices pulvinar tortor. Quisque vel lorem porttitor, malesuada arcu quis, fringilla risus. Pellentesque eu consequat augue.</p>
+                                            <p className="fs-5 mb-4">Our clients' success is our greatest achievement. Businesses across industries trust 100Eyes Technologies for our commitment to quality, transparency, and timely delivery. Their words reflect the trust we''ve earned through consistent results and dedicated support.</p>
                                             <div className="d-flex align-items-center">
                                                 <img className="flex-shrink-0" src="img/testimonial-1.jpg" alt />
                                                 <div className="ps-3">
-                                                    <h5 className="mb-1">Client Name</h5>
-                                                    <span className="text-primary">Profession</span>
+                                                    <h5 className="mb-1">Sayda Jewels</h5>
+                                                    <span className="text-primary">Artificial Jewellery Store</span>
                                                 </div>
                                             </div>
                                         </div>
@@ -524,12 +530,12 @@ We merge creativity, technology, and data-driven strategy to build experiences t
                                             <div className="icon-box-primary mb-4">
                                                 <i className="bi bi-chat-left-quote text-dark" />
                                             </div>
-                                            <p className="fs-5 mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur tellus augue, iaculis id elit eget, ultrices pulvinar tortor. Quisque vel lorem porttitor, malesuada arcu quis, fringilla risus. Pellentesque eu consequat augue.</p>
+                                            <p className="fs-5 mb-4">At 100Eyes Technologies, we take pride in long-term partnerships built on reliability and results. Our clients appreciate our professional approach, technical expertise, and the measurable impact our solutions bring to their business.</p>
                                             <div className="d-flex align-items-center">
                                                 <img className="flex-shrink-0" src="img/testimonial-2.jpg" alt />
                                                 <div className="ps-3">
-                                                    <h5 className="mb-1">Client Name</h5>
-                                                    <span className="text-primary">Profession</span>
+                                                    <h5 className="mb-1">Womancart</h5>
+                                                    <span className="text-primary">Cosmetic ecommerce</span>
                                                 </div>
                                             </div>
                                         </div>
@@ -544,4 +550,38 @@ We merge creativity, technology, and data-driven strategy to build experiences t
 
         </>
     )
+}
+
+// Initialize jQuery plugins that require DOM elements after React mount
+// This keeps initialization scoped to the Home page and avoids double-init issues
+export function __initHomeCarousels() {
+    if (typeof window === 'undefined') return
+    const $ = window.jQuery
+    if (!$) return
+    try {
+        if ($('.testimonial-carousel').length && typeof $.fn.owlCarousel === 'function') {
+            // destroy existing instance if present to avoid double-init
+            try { $('.testimonial-carousel').trigger('destroy.owl.carousel') } catch (e) { /* ignore */ }
+            $('.testimonial-carousel').owlCarousel({
+                autoplay: true,
+                smartSpeed: 1000,
+                items: 1,
+                loop: true,
+                dots: false,
+                nav: true,
+                navText: ['<i class="bi bi-arrow-left"></i>','<i class="bi bi-arrow-right"></i>']
+            })
+        }
+    } catch (err) {
+        // fail silently — plugin may not be available in some environments
+        // console.warn('Owl init failed', err)
+    }
+}
+
+export default function HomeWrapper(props) {
+    useEffect(() => {
+        __initHomeCarousels()
+    }, [])
+
+    return <Home {...props} />
 }

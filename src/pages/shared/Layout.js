@@ -8,7 +8,7 @@ import socialLinks from '../../config/socialLinks'
 export default function Layout() {
     return (
         <>
-            
+          
             <Top />
             <Menu />
             <PageBanner />

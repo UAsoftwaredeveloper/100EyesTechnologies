@@ -6,9 +6,9 @@ export default function Menu() {
     return (
         <>
             {/* Navbar Start */}
-            <div className="container-fluid mt-4 py-3 bg-white shadow-sm">
+            <div className="container-fluid mt-4 py-3 shadow-sm">
                 <div className="container">
-                    <nav className="navbar navbar-expand-lg navbar-light bg-white py-lg-0 px-lg-3 site-navbar sticky-top">
+                    <nav className="navbar navbar-expand-lg bg-white navbar-light py-lg-0 px-lg-3 site-navbar sticky-top">
                         <Link to="index" className="navbar-brand d-lg-none">
                             <h1 className="text-primary m-0">Lab<span className="text-dark">sky</span></h1>
                         </Link>

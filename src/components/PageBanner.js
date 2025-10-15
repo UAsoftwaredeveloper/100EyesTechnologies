@@ -9,17 +9,17 @@ const banners = {
     '/': {
         slides: [
             {
-                image: '/img/carousel-1.jpg',
-                title: 'Award Winning Laboratory Center',
+                image: '/img/banner 2.png',
+                title: 'High Quality Digital Solutions',
                 subtitle:
-                    'Providing accurate diagnostics and innovative healthcare solutions to improve patient outcomes.',
+                    'Providing accurate scalable and innovative healthcare solutions to improve future scope.',
                 ctaText: 'Explore More',
                 ctaLink: '/about-us',
                 align: 'start',
             },
             {
-                image: '/img/carousel-2.jpg',
-                title: 'Expert Doctors & Lab Assistants',
+                image: '/img/banner%20tech.png',
+                title: 'Technology Services Experts & Quality Assurance',
                 subtitle:
                     'Skilled professionals committed to delivering high quality testing and care.',
                 ctaText: 'Our Services',
@@ -31,7 +31,7 @@ const banners = {
     '/about-us': {
         slides: [
             {
-                image: '/img/about-1.jpg',
+                image: '/img/skillset banner.png',
                 title: 'About 100Eyes Technologies',
                 subtitle: 'We build enterprise-grade software and digital solutions for modern businesses.',
                 ctaText: 'Contact Us',
@@ -43,7 +43,7 @@ const banners = {
     '/service': {
         slides: [
             {
-                image: '/img/feature.jpg',
+                image: '/img/banner 3.png',
                 title: 'Our Services',
                 subtitle: 'Custom software, cloud migration, and managed services tailored to your needs.',
                 ctaText: 'View Services',
@@ -55,7 +55,7 @@ const banners = {
     '/blogs': {
         slides: [
             {
-                image: '/img/carousel-2.jpg',
+                image: '/img/banner 5.png',
                 title: 'Insights & Articles',
                 subtitle: 'Read our latest articles on technology, best practices and industry trends.',
                 ctaText: 'Read Blog',
@@ -112,7 +112,7 @@ export default function PageBanner() {
                 <div className="carousel-inner">
                     {banner.slides.map((slide, idx) => (
                         <div key={idx} className={`carousel-item ${idx === 0 ? 'active' : ''}`}>
-                            <img className="w-100" src={slide.image} alt={slide.title} />
+                            <img className="w-100 m-0" src={slide.image} alt={slide.title} />
                             <div className="carousel-caption">
                                 <div className="container">
                                     <div className={`row justify-content-${slide.align === 'end' ? 'end' : 'start'}`}>
