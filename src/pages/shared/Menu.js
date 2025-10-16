@@ -9,9 +9,7 @@ export default function Menu() {
             <div className="container-fluid mt-4 py-3 shadow-sm">
                 <div className="container">
                     <nav className="navbar navbar-expand-lg bg-white navbar-light py-lg-0 px-lg-3 site-navbar sticky-top">
-                        <Link to="index" className="navbar-brand d-lg-none">
-                            <h1 className="text-primary m-0">Lab<span className="text-dark">sky</span></h1>
-                        </Link>
+                        
                         <button type="button" className="navbar-toggler me-0" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
                             <span className="navbar-toggler-icon" />
                         </button>
