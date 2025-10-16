@@ -16,14 +16,33 @@
     new WOW().init();
 
 
-    // Sticky Navbar
-    $(window).scroll(function () {
-        if ($(this).scrollTop() > 300) {
-            $('.sticky-top').addClass('bg-white shadow-sm').css('top', '-1px');
-        } else {
-            $('.sticky-top').removeClass('bg-white shadow-sm').css('top', '-100px');
-        }
-    });
+    // Sticky Navbar - hide on scroll down, show on scroll up
+    (function () {
+        var lastScroll = 0;
+        var $win = $(window);
+        var $nav = $('.site-navbar');
+        var navHeight = $nav.outerHeight() || 80;
+
+        $win.on('scroll', function () {
+            var st = $win.scrollTop();
+            // add background when scrolled past threshold
+            if (st > 50) {
+                $nav.addClass('bg-white shadow-sm');
+            } else {
+                $nav.removeClass('bg-white shadow-sm');
+            }
+
+            if (st > lastScroll && st > navHeight) {
+                // scrolling down
+                $nav.css({ transform: 'translateY(-' + navHeight + 'px)', transition: 'transform 200ms ease' });
+            } else {
+                // scrolling up
+                $nav.css({ transform: 'translateY(0)', transition: 'transform 200ms ease' });
+            }
+
+            lastScroll = st;
+        });
+    })();
 
 
     // Facts counter
