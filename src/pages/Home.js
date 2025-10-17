@@ -37,7 +37,7 @@ function Home() {
                                     <img className="img-fluid" src="img/banner 4.png" alt="100Eyes banner graphic" />
                                     </div>
                                     <div className="col-6">
-                                    <img className="img-fluid" src="img/ecommerce banner.png" alt="E-commerce solutions banner" />
+                                    <img className="img-fluid" src="img/ecommerce banner.png" alt="Ecommerce solutions banner" />
                                     </div>
                                     <div className="col-6">
                                     <img className="img-fluid" src="img/unnamed.jpg" alt="Decorative graphic" />
