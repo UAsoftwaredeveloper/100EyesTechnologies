@@ -1,5 +1,5 @@
 import React from 'react'
-import { Link } from 'react-Linkr-dom'
+import { Link } from 'react-router-dom'
 
 export default function Sitemap(){
     return (
@@ -22,8 +22,7 @@ export default function Sitemap(){
                 <li><Link to="content-management-system">Content Management System</Link></li>
                 <li><Link to="business-automation">Business Automation</Link></li>
                 <li><Link to="ecommerce">Ecommerce Solution</Link></li>
-                <li> <Link to="category/{slug}">CategoryPage</Link></li>
-                                    </ul>
+            </ul>
         </div>
     )
 }
