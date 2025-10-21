@@ -6,7 +6,7 @@ import Testimonial from "./pages/Testimonial";
 import Team from "./pages/Team";
 import Appointment from "./pages/Appointment";
 import Feature from "./pages/Feature";
-import Service from "./pages/Service";
+import Service from "./pages/WebDevelopmentServices";
 import Contact from "./pages/Contact";
 import Home from "./pages/Home";
 import AboutUs from './pages/AboutUs'
@@ -17,6 +17,13 @@ import Terms from './pages/Terms'
 import Sitemap from './pages/Sitemap'
 import CategoryPage from './pages/CategoryPage'
 import ECommerce from './pages/ECommerce'
+import BusinessAutomation from './pages/BusinessAutomationCloud'
+import CustomSoftwareDevelopment from "./pages/CustomSoftwareDevelopment";
+import MobileAppDevelopment from "./pages/MobileAppDevelopment";
+import DigitalMarketingServices from "./pages/DigitalMarketingSEO";
+import ContentManagementSystem from "./pages/ContentManagementSystem";
+import CustomerRelationshipManagement from "./pages/CustomerRelationshipManagement";
+import OnPayroll from "./pages/OnPayroll";
 
 import NotFound from "./pages/NotFound";
 
@@ -40,6 +47,14 @@ function ChangeApp() {
                     <Route path="ecommerce" element={<ECommerce />}></Route>
                     <Route path="call-us" element={<CallUs />}></Route>
                     <Route path="privacy" element={<PrivacyPolicy />}></Route>
+                    <Route path="terms" element={<Terms />}></Route>
+                    <Route path="terms" element={<OnPayroll />}></Route>
+                    <Route path="terms" element={<MobileAppDevelopment />}></Route>
+                    <Route path="terms" element={<DigitalMarketingServices />}></Route>
+                    <Route path="terms" element={<CustomSoftwareDevelopment />}></Route>
+                    <Route path="terms" element={<CustomerRelationshipManagement />}></Route>
+                    <Route path="terms" element={<ContentManagementSystem />}></Route>
+                    <Route path="terms" element={<BusinessAutomation />}></Route>
                     <Route path="terms" element={<Terms />}></Route>
                     <Route path="sitemap" element={<Sitemap />}></Route>
                         <Route path="category/:slug" element={<CategoryPage />}></Route>

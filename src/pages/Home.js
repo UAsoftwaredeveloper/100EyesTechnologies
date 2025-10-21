@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
-
+import Helmet from "../components/Helmet";
 function Home() {
     const [apptName, setApptName] = useState('')
     const [apptEmail, setApptEmail] = useState('')
@@ -16,15 +16,107 @@ function Home() {
             return
         }
 
-        const to = '100eyestechnologies@gmail.com'
+        const to = 'info@100eyestechnologies.com'
         const subject = `Appointment request from ${apptName || apptEmail}`
         const body = `Name: ${apptName}\nEmail: ${apptEmail}\nMobile: ${apptMobile}\nService: ${apptService}\n\nMessage:\n${apptMessage}`
         const mailto = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
         window.location.href = mailto
     }
-
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "100 Eyes Technologies LLP",
+  "url": "https://100eyestechnologies.com",
+  "logo": "https://100eyestechnologies.com/assets/logo.webp",
+  "foundingDate": "2025-10-01",
+  "founders": [
+    {
+      "@type": "Person",
+      "name": "Umesh Aggarwal"
+    }
+  ],
+  "description": "100 Eyes Technologies Pvt Ltd is a Delhi-based IT company offering custom software development, web & mobile applications, cloud integration, and digital transformation solutions for startups and SMEs worldwide.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "New Delhi",
+    "addressRegion": "Delhi",
+    "addressCountry": "India"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+91-7011158577",
+    "contactType": "customer support",
+    "email": "info@100eyestechnologies.com",
+    "availableLanguage": ["English", "Hindi"]
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/100eyestechnologies",
+    "https://www.facebook.com/100eyestechnologies",
+    "https://www.instagram.com/100eyestechnologies",
+    "https://twitter.com/100eyestech"
+  ],
+  "knowsAbout": [
+    "Custom Software Development",
+    "Web Application Development",
+    "Mobile App Development",
+    "Cloud Solutions",
+    "E-Commerce Solutions",
+    "CRM and ERP Systems",
+    "Technical Resource Payroll",
+    "Content Management Systems",
+    "AI and Automation"
+  ],
+  "serviceType": "Software & Cloud Development Services",
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Technology Solutions Offered by 100 Eyes Technologies",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Custom Software Development",
+          "description": "Tailored software solutions built with modern frameworks for scalability and performance."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Web and Mobile App Development",
+          "description": "Building responsive and high-performance web & mobile applications."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Cloud Solutions & Integration",
+          "description": "Deploy, manage, and scale applications securely using cloud infrastructure."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Digital Transformation Consulting",
+          "description": "Helping enterprises modernize systems, automate workflows, and embrace AI-powered tools."
+        }
+      }
+    ]
+  }
+};
     return (
         <>
+           <Helmet>
+        {/* existing meta tags you already have */}
+        <title>100 Eyes Technologies - Custom Software, Web & Mobile Apps, Cloud Solutions</title>
+        <meta name="description" content="100 Eyes Technologies provides custom software development, responsive web & mobile applications, cloud and digital transformation services for startups and SMEs." />
+        {/* JSON-LD structured data */}
+        <script type="application/ld+json">
+          {JSON.stringify(structuredData)}
+        </script>
+      </Helmet>
             <div>
 
                 {/* About Start */}
@@ -34,13 +126,13 @@ function Home() {
                             <div className="col-lg-6 wow fadeIn" data-wow-delay="0.1s">
                                 <div className="row g-0">
                                     <div className="col-6">
-                                    <img className="img-fluid" src="img/banner 4.png" alt="100Eyes banner graphic" />
+                                    <img className="img-fluid" src="img/banner 4.webp" alt="100Eyes banner graphic" />
                                     </div>
                                     <div className="col-6">
-                                    <img className="img-fluid" src="img/ecommerce banner.png" alt="Ecommerce solutions banner" />
+                                    <img className="img-fluid" src="img/ecommerce banner.webp" alt="Ecommerce solutions banner" />
                                     </div>
                                     <div className="col-6">
-                                    <img className="img-fluid" src="img/unnamed.jpg" alt="Decorative graphic" />
+                                    <img className="img-fluid" src="img/unnamed.webp" alt="Decorative graphic" />
                                     </div>
                                     <div className="col-6">
                                         <div className="bg-primary w-100 h-100 mt-n5 ms-n5 d-flex flex-column align-items-center justify-content-center">
@@ -411,7 +503,7 @@ We merge creativity, technology, and data-driven strategy to build experiences t
                     <div className="container pb-5">
                         <div className="row g-5 align-items-center mb-5">
                             <div className="col-md-6 wow fadeIn" data-wow-delay="0.3s">
-                                <img className="img-fluid w-100" src="img/team-1.jpg" alt />
+                                <img className="img-fluid w-100" src="img/team-1.webp" alt />
                             </div>
                             <div className="col-md-6 wow fadeIn" data-wow-delay="0.5s">
                                 <h1 className="display-6 mb-3">Dr. John Martin</h1>
@@ -432,7 +524,7 @@ We merge creativity, technology, and data-driven strategy to build experiences t
                             <div className="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
                                 <div className="team-item">
                                     <div className="position-relative overflow-hidden">
-                                        <img className="img-fluid w-100" src="img/team-2.jpg" alt />
+                                        <img className="img-fluid w-100" src="img/team-2.webp" alt />
                                         <div className="team-social">
                                             <a className="btn btn-square btn-light mx-1" href><i className="fab fa-facebook-f" /></a>
                                             <a className="btn btn-square btn-light mx-1" href><i className="fab fa-twitter" /></a>
@@ -449,7 +541,7 @@ We merge creativity, technology, and data-driven strategy to build experiences t
                             <div className="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
                                 <div className="team-item">
                                     <div className="position-relative overflow-hidden">
-                                        <img className="img-fluid w-100" src="img/team-3.jpg" alt />
+                                        <img className="img-fluid w-100" src="img/team-3.webp" alt />
                                         <div className="team-social">
                                             <a className="btn btn-square btn-light mx-1" href><i className="fab fa-facebook-f" /></a>
                                             <a className="btn btn-square btn-light mx-1" href><i className="fab fa-twitter" /></a>
@@ -466,7 +558,7 @@ We merge creativity, technology, and data-driven strategy to build experiences t
                             <div className="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
                                 <div className="team-item">
                                     <div className="position-relative overflow-hidden">
-                                        <img className="img-fluid w-100" src="img/team-4.jpg" alt />
+                                        <img className="img-fluid w-100" src="img/team-4.webp" alt />
                                         <div className="team-social">
                                             <a className="btn btn-square btn-light mx-1" href><i className="fab fa-facebook-f" /></a>
                                             <a className="btn btn-square btn-light mx-1" href><i className="fab fa-twitter" /></a>
@@ -483,7 +575,7 @@ We merge creativity, technology, and data-driven strategy to build experiences t
                             <div className="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.7s">
                                 <div className="team-item">
                                     <div className="position-relative overflow-hidden">
-                                        <img className="img-fluid w-100" src="img/team-5.jpg" alt />
+                                        <img className="img-fluid w-100" src="img/team-5.webp" alt />
                                         <div className="team-social">
                                             <a className="btn btn-square btn-light mx-1" href><i className="fab fa-facebook-f" /></a>
                                             <a className="btn btn-square btn-light mx-1" href><i className="fab fa-twitter" /></a>
@@ -519,7 +611,7 @@ We merge creativity, technology, and data-driven strategy to build experiences t
                                             </div>
                                             <p className="fs-5 mb-4">Our clients' success is our greatest achievement. Businesses across industries trust 100Eyes Technologies for our commitment to quality, transparency, and timely delivery. Their words reflect the trust we''ve earned through consistent results and dedicated support.</p>
                                             <div className="d-flex align-items-center">
-                                                <img className="flex-shrink-0" src="img/testimonial-1.jpg" alt />
+                                                <img className="flex-shrink-0" src="img/testimonial-1.webp" alt />
                                                 <div className="ps-3">
                                                     <h5 className="mb-1">Sayda Jewels</h5>
                                                     <span className="text-primary">Artificial Jewellery Store</span>
@@ -532,7 +624,7 @@ We merge creativity, technology, and data-driven strategy to build experiences t
                                             </div>
                                             <p className="fs-5 mb-4">At 100Eyes Technologies, we take pride in long-term partnerships built on reliability and results. Our clients appreciate our professional approach, technical expertise, and the measurable impact our solutions bring to their business.</p>
                                             <div className="d-flex align-items-center">
-                                                <img className="flex-shrink-0" src="img/testimonial-2.jpg" alt />
+                                                <img className="flex-shrink-0" src="img/testimonial-2.webp" alt />
                                                 <div className="ps-3">
                                                     <h5 className="mb-1">Womancart</h5>
                                                     <span className="text-primary">Cosmetic ecommerce</span>

@@ -9,7 +9,7 @@ const banners = {
     '/': {
         slides: [
             {
-                image: '/img/banner 2.png',
+                image: '/img/banner 2.webp',
                 title: 'High Quality Digital Solutions',
                 subtitle:
                     'Providing accurate scalable and innovative healthcare solutions to improve future scope.',
@@ -18,7 +18,7 @@ const banners = {
                 align: 'start',
             },
             {
-                image: '/img/banner%20tech.png',
+                image: '/img/banner%20tech.webp',
                 title: 'Technology Services Experts & Quality Assurance',
                 subtitle:
                     'Skilled professionals committed to delivering high quality testing and care.',
@@ -31,7 +31,7 @@ const banners = {
     '/about-us': {
         slides: [
             {
-                image: '/img/skillset banner.png',
+                image: '/img/About-us.webp',
                 title: 'About 100Eyes Technologies',
                 subtitle: 'We build enterprise-grade software and digital solutions for modern businesses.',
                 ctaText: 'Contact Us',
@@ -43,7 +43,7 @@ const banners = {
     '/service': {
         slides: [
             {
-                image: '/img/banner 3.png',
+                image: '/img/banner 3.webp',
                 title: 'Our Services',
                 subtitle: 'Custom software, cloud migration, and managed services tailored to your needs.',
                 ctaText: 'View Services',
@@ -55,7 +55,7 @@ const banners = {
     '/blogs': {
         slides: [
             {
-                image: '/img/banner 5.png',
+                image: '/img/banner 5.webp',
                 title: 'Insights & Articles',
                 subtitle: 'Read our latest articles on technology, best practices and industry trends.',
                 ctaText: 'Read Blog',
@@ -67,7 +67,91 @@ const banners = {
     '/contact-us': {
         slides: [
             {
-                image: '/img/footer.png',
+                image: '/img/contact-us banner.webp',
+                title: 'Get In Touch',
+                subtitle: 'Reach out to our sales or support teams to discuss your project.',
+                ctaText: 'Contact Us',
+                ctaLink: '/contact-us',
+                align: 'start',
+            },
+        ],
+    },
+    '/business-automation': {
+        slides: [
+            {
+                image: '/img/banner 2.webp',
+                title: 'Get In Touch',
+                subtitle: 'Reach out to our sales or support teams to discuss your project.',
+                ctaText: 'Contact Us',
+                ctaLink: '/contact-us',
+                align: 'start',
+            },
+        ],
+    },
+    '/content-management-system': {
+        slides: [
+            {
+                image: '/img/cms banner.webp',
+                title: 'Get In Touch',
+                subtitle: 'Reach out to our sales or support teams to discuss your project.',
+                ctaText: 'Contact Us',
+                ctaLink: '/contact-us',
+                align: 'start',
+            },
+        ],
+    },
+    '/customer-relation-management': {
+        slides: [
+            {
+                image: '/img/banner 5.webp',
+                title: 'Get In Touch',
+                subtitle: 'Reach out to our sales or support teams to discuss your project.',
+                ctaText: 'Contact Us',
+                ctaLink: '/contact-us',
+                align: 'start',
+            },
+        ],
+    },
+     '/custom-software-development': {
+        slides: [
+            {
+                image: '/img/banner 4.webp',
+                title: 'Get In Touch',
+                subtitle: 'Reach out to our sales or support teams to discuss your project.',
+                ctaText: 'Contact Us',
+                ctaLink: '/contact-us',
+                align: 'start',
+            },
+        ],
+    },
+     '/digital-promotion': {
+        slides: [
+            {
+                image: '/img/banner 5.webp',
+                title: 'Get In Touch',
+                subtitle: 'Reach out to our sales or support teams to discuss your project.',
+                ctaText: 'Contact Us',
+                ctaLink: '/contact-us',
+                align: 'start',
+            },
+        ],
+    },
+     '/mobile-app-development': {
+        slides: [
+            {
+                image: '/img/banner 6.webp',
+                title: 'Get In Touch',
+                subtitle: 'Reach out to our sales or support teams to discuss your project.',
+                ctaText: 'Contact Us',
+                ctaLink: '/contact-us',
+                align: 'start',
+            },
+        ],
+    },
+     '/on-payroll': {
+        slides: [
+            {
+                image: '/img/skillset banner.webp',
                 title: 'Get In Touch',
                 subtitle: 'Reach out to our sales or support teams to discuss your project.',
                 ctaText: 'Contact Us',
@@ -87,7 +171,7 @@ function getBannerForPath(pathname) {
         return {
             slides: [
                 {
-                    image: '/img/feature.jpg',
+                    image: '/img/feature.webp',
                     title: titleFromSlug(slug),
                     subtitle: 'Browse our curated selection and launch your online presence in this category.',
                     ctaText: 'Contact Sales',

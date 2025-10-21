@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ai-automation",
+    "title": "AI-Powered Automation",
+    "icon": "⚡",
+    "short": "Automate workflows and reduce human error with AI-driven business logic.",
+    "details": "AI-powered automation enables your business to eliminate repetitive manual tasks, streamline complex processes, and enhance efficiency across departments. 100 Eyes Technologies integrates smart automation modules that adapt to your workflow, saving time and resources while maintaining accuracy.",
+    "image": "/img/ai-automation.webp"
+  },
+  {
+    "id": "cloud-scalability",
+    "title": "Cloud Scalability",
+    "icon": "☁️",
+    "short": "Scale your business seamlessly with flexible, high-availability cloud infrastructure.",
+    "details": "Our cloud-native systems are built for unlimited scalability, ensuring your digital platforms handle growing user demands without downtime. With 100 Eyes Technologies, you can deploy securely across multi-cloud or hybrid environments and grow your infrastructure as your business expands.",
+    "image": "/img/cloud.webp"
+  },
+  {
+    "id": "enterprise-security",
+    "title": "Enterprise-Grade Security",
+    "icon": "🔐",
+    "short": "Multi-layer data protection and encrypted architecture for enterprise systems.",
+    "details": "Security is at the core of every solution we build. From encrypted data storage to secure API endpoints, we apply the latest cybersecurity standards to safeguard your systems. Regular audits and vulnerability testing ensure your business stays compliant and protected.",
+    "image": "/img/enterprise-security.webp"
+  },
+  {
+    "id": "real-time-analytics",
+    "title": "Real-Time Analytics",
+    "icon": "📊",
+    "short": "Gain valuable insights with live dashboards and predictive analytics.",
+    "details": "Get actionable insights from your data in real-time with our integrated analytics dashboards. We help you make informed decisions with AI-backed reports and performance tracking that enhance productivity and revenue forecasting.",
+    "image": "/img/real-time-analytics.webp"
+  },
+  {
+    "id": "integration-friendly",
+    "title": "Integration Friendly",
+    "icon": "🤝",
+    "short": "Connect seamlessly with CRM, ERP, and third-party APIs.",
+    "details": "100 Eyes Technologies designs systems that integrate effortlessly with your existing tools — whether it’s Salesforce, WordPress, SAP, or custom APIs. Our integration-first approach keeps your digital ecosystem unified and efficient.",
+    "image": "/img/integration-friendly.webp"
+  },
+  {
+    "id": "performance-optimized",
+    "title": "Performance Optimized",
+    "icon": "🚀",
+    "short": "Optimized backend logic and smart caching for maximum speed.",
+    "details": "We prioritize performance through clean code architecture, optimized database queries, and intelligent caching systems. This ensures that every user interaction is lightning-fast, smooth, and engaging — across all devices.",
+    "image": "/img/performance-optimized.webp"
+  }
+]

@@ -15,7 +15,7 @@ export default function Contact() {
       alert('Please read and accept the Privacy Policy and Terms & Conditions before submitting.')
       return
     }
-    const to = '100eyestechnologies@gmail.com'
+    const to = 'info@100eyestechnologies.com'
     const subject = `Contact from ${name || email}`
   const body = `Name: ${name}\nEmail: ${email}\nPhone: ${phone}\nService: ${service}\n\nMessage:\n${message}`
     const mailto = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`

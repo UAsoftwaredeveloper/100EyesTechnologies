@@ -11,13 +11,13 @@ export default function Top() {
                     <div className="d-flex align-items-center justify-content-between">
                         <div className="d-flex align-items-center">
                             <Link to="/" className="d-flex align-items-center text-decoration-none">
-                                <img src="/img/logo.png" alt="100Eyes" style={{ width: 200 }} />
+                                <img src="/img/logo.webp" alt="100Eyes" style={{ width: 200 }} />
                                 
                             </Link>
-                               <div className="ms-2">
-                                    <div className="fw-bold fs-2">100Eyes Technologies Pvt Ltd</div>
+                               {/* <div className="ms-2">
+                                    <div className="fw-bold fs-2">100Eyes Technologies LLP</div>
                                     <small className="text-muted">Digital Solutions</small>
-                                </div>
+                                </div> */}
                            
                             
                         </div>

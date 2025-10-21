@@ -20,10 +20,10 @@ export default function Layout() {
                             <Link to="/" className="navbar-brand">
                                 <h1 className="h1 text-primary mb-0">100Eyes<span className="text-white"> Technologies</span></h1>
                             </Link>
-                            <p className="fs-5 mb-4">100Eyes Technologies Pvt Ltd provides enterprise-grade software solutions and consultancy. We build reliable, scalable products for our clients.</p>
-                            <p><i className="fa fa-map-marker-alt me-2" />Mumbai, India</p>
-                            <p><i className="fa fa-phone-alt me-2" />+91 98765 43210</p>
-                            <p><i className="fa fa-envelope me-2" />contact@100eyestech.com</p>
+                            <p className="fs-5 mb-4">100Eyes Technologies LLP provides enterprise-grade software solutions and consultancy. We build reliable, scalable products for our clients.</p>
+                            <p><i className="fa fa-map-marker-alt me-2" />North Delhi, India</p>
+                            <p><i className="fa fa-phone-alt me-2" />+91 7011158577</p>
+                            <p><i className="fa fa-envelope me-2" />info@100eyestechnologies.com</p>
                             <div className="d-flex mt-4">
                                 <a className="btn btn-lg-square btn-primary me-2" href={socialLinks.twitter} target="_blank" rel="noopener noreferrer"><i className="fab fa-twitter" /></a>
                                 <a className="btn btn-lg-square btn-primary me-2" href={socialLinks.facebook} target="_blank" rel="noopener noreferrer"><i className="fab fa-facebook-f" /></a>
@@ -47,7 +47,7 @@ export default function Layout() {
                                     <Link className="btn btn-link" to="/terms">Terms &amp; Conditions</Link>
                                     <Link className="btn btn-link" to="/sitemap">Site Map</Link>
                                 </div>
-                                <div className="col-sm-12">
+                                <div className="col-sm-12 d-none">
                                     <h4 className="text-light mb-4">Newsletter</h4>
                                     <div className="w-100">
                                         <div className="input-group">
