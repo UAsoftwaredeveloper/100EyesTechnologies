@@ -48,15 +48,14 @@ function ChangeApp() {
                     <Route path="call-us" element={<CallUs />}></Route>
                     <Route path="privacy" element={<PrivacyPolicy />}></Route>
                     <Route path="terms" element={<Terms />}></Route>
-                    <Route path="terms" element={<OnPayroll />}></Route>
-                    <Route path="terms" element={<MobileAppDevelopment />}></Route>
-                    <Route path="terms" element={<DigitalMarketingServices />}></Route>
-                    <Route path="terms" element={<CustomSoftwareDevelopment />}></Route>
-                    <Route path="terms" element={<CustomerRelationshipManagement />}></Route>
-                    <Route path="terms" element={<ContentManagementSystem />}></Route>
-                    <Route path="terms" element={<BusinessAutomation />}></Route>
-                    <Route path="terms" element={<Terms />}></Route>
-                    <Route path="sitemap" element={<Sitemap />}></Route>
+                    <Route path="on-payroll" element={<OnPayroll />}></Route>
+                    <Route path="mobile-app-development" element={<MobileAppDevelopment />}></Route>
+                    <Route path="digital-marketing" element={<DigitalMarketingServices />}></Route>
+                    <Route path="custome-software-development" element={<CustomSoftwareDevelopment />}></Route>
+                    <Route path="customer-relationship-management" element={<CustomerRelationshipManagement />}></Route>
+                    <Route path="content-management-system" element={<ContentManagementSystem />}></Route>
+                    <Route path="business-automation-&-cloud" element={<BusinessAutomation />}></Route>
+                   <Route path="sitemap" element={<Sitemap />}></Route>
                         <Route path="category/:slug" element={<CategoryPage />}></Route>
                     <Route path="*" element={<NotFound />}></Route>
                 </Route>
