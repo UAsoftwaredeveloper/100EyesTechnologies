@@ -1,3 +1,22 @@
-# https://www.robotstxt.org/robotstxt.html
+# robots.txt for https://100eyestechnologies.com
 User-agent: *
-Disallow:
+Allow: /
+
+# Disallow admin or internal paths (agar aage add ho)
+Disallow: /admin/
+Disallow: /api/
+Disallow: /dashboard/
+Disallow: /private/
+
+# Sitemap Location
+Sitemap: https://100eyestechnologies.com/sitemap.xml
+
+# Crawling Rules
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: *
+Crawl-delay: 5
