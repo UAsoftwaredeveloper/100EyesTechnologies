@@ -39,7 +39,7 @@ function ChangeApp() {
                     <Route path="about-us" element={<AboutUs />}></Route>
                     <Route path="contact-us" element={<Contact />}></Route>
                     <Route path="service" element={<Service />}></Route>
-                    <Route path="feature" element={<Feature />}></Route>
+                    <Route path="features" element={<Feature />}></Route>
                     <Route path="appointment" element={<Appointment />}></Route>
                     <Route path="team" element={<Team />}></Route>
                     <Route path="testimonial" element={<Testimonial />}></Route>
