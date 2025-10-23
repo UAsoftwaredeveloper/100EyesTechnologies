@@ -46,8 +46,8 @@ function ChangeApp() {
                     <Route path="blogs" element={<Blogs />}></Route>
                     <Route path="ecommerce" element={<ECommerce />}></Route>
                     <Route path="call-us" element={<CallUs />}></Route>
-                    <Route path="privacy" element={<PrivacyPolicy />}></Route>
-                    <Route path="terms" element={<Terms />}></Route>
+                    <Route path="privacy-policy" element={<PrivacyPolicy />}></Route>
+                    <Route path="terms-and-conditions" element={<Terms />}></Route>
                     <Route path="on-payroll" element={<OnPayroll />}></Route>
                     <Route path="mobile-app-development" element={<MobileAppDevelopment />}></Route>
                     <Route path="digital-marketing" element={<DigitalMarketingServices />}></Route>

@@ -36,6 +36,7 @@ export default function Sitemap() {
         <li><Link to="/content-management-system" className="text-decoration-none text-dark">Content Management System</Link></li>
         <li><Link to="/business-automation" className="text-decoration-none text-dark">Business Automation</Link></li>
         <li><Link to="/ecommerce" className="text-decoration-none text-dark">E-Commerce Solution</Link></li>
+        <li><Link to="/features" className="nav-item nav-link">Features</Link></li>
       </ul>
     </div>
   );

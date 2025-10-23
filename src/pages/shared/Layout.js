@@ -43,8 +43,8 @@ export default function Layout() {
                                 </div>
                                 <div className="col-sm-6">
                                     <h4 className="text-light mb-4">Legal</h4>
-                                    <Link className="btn btn-link" to="/privacy">Privacy Policy</Link>
-                                    <Link className="btn btn-link" to="/terms">Terms &amp; Conditions</Link>
+                                    <Link className="btn btn-link" to="/privacy-policy">Privacy Policy</Link>
+                                    <Link className="btn btn-link" to="/terms-and-conditions">Terms &amp; Conditions</Link>
                                     <Link className="btn btn-link" to="/sitemap">Site Map</Link>
                                 </div>
                                 <div className="col-sm-12 d-none">

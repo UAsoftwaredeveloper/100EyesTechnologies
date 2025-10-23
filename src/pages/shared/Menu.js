@@ -19,7 +19,7 @@ export default function Menu() {
                                 <Link to="about-us" className="nav-item nav-link">About Us</Link>
                                 <Link to="service" className="nav-item nav-link">Our Services</Link>
                                 <Link to="blogs" className="nav-item nav-link">Blogs</Link>
-                                <Link to="fautures" className="nav-item nav-link">Features</Link>
+                                <Link to="features" className="nav-item nav-link">Features</Link>
                                 <Link to="contact-us" className="nav-item nav-link">Contact Us</Link>
                                 <Link to="call-us" className="nav-item nav-link">Call Us</Link>
                             </div>
