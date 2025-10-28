@@ -1,29 +1,21 @@
 import React from "react";
-import Helmet from "../components/Helmet";
+import SEO from "../components/SEO";
 
 export default function AboutPage() {
   return (
     <div className="container my-5">
-      <Helmet>
-        <title>About 100Eyes Technologies LLP | Leading IT & Software Development Company</title>
-        <meta
-          name="description"
-          content="100Eyes Technologies LLP is a Delhi-based IT and software development company specializing in enterprise solutions, web & mobile apps, AI automation, and cloud transformation. We help startups and enterprises scale through smart digital innovation."
-        />
+      <SEO
+        title="About 100Eyes Technologies LLP | Leading IT & Software Development Company"
+        description="100Eyes Technologies LLP is a Delhi-based IT and software development company specializing in enterprise solutions, web & mobile apps, AI automation, and cloud transformation. We help startups and enterprises scale through smart digital innovation."
+  canonical="https://100eyestechnologies.com/about-us"
+  openGraph={{ image: 'https://100eyestechnologies.com/img/about-banner.webp' }}
+      >
         <meta
           name="keywords"
           content="100Eyes Technologies, software development company, web app development, mobile app development, AI automation, cloud computing, digital transformation, IT services India, enterprise software solutions"
         />
-  <meta name="author" content="100Eyes Technologies LLP" />
-  <meta property="og:title" content="About 100Eyes Technologies LLP" />
-        <meta
-          property="og:description"
-          content="We are a trusted IT partner delivering high-performance software and digital solutions to businesses worldwide."
-        />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://100eyestechnologies.com/about-us" />
-        <meta property="og:image" content="https://100eyestechnologies.com/img/about-banner.jpg" />
-      </Helmet>
+        <meta name="author" content="100Eyes Technologies LLP" />
+      </SEO>
 
   <h1 className="mb-4">About 100Eyes Technologies LLP</h1>
       <p>
@@ -85,6 +77,12 @@ export default function AboutPage() {
       <p className="mt-4">
         Explore how we can help your business grow. <a href="/contact-us">Contact our team</a> today to discuss your project
         and discover the right digital solution for your vision.
+      </p>
+      
+      <p className="mt-3">
+        For best practices on web performance and search-friendly markup, we follow guidance from trusted sources such as
+        <a href="https://developer.mozilla.org/en-US/docs/Web/Performance" target="_blank" rel="noopener noreferrer"> MDN Web Performance</a> and the
+        <a href="https://developers.google.com/search/docs/beginner/seo-starter-guide" target="_blank" rel="noopener noreferrer"> Google SEO Starter Guide</a>.
       </p>
     </div>
   );

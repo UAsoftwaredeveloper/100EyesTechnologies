@@ -1,17 +1,14 @@
 import React from "react";
-import { Helmet } from "react-helmet";
+import SEO from "../components/SEO";
 
 export default function PrivacyPolicy() {
   return (
     <div className="min-h-screen bg-white text-gray-800">
-      <Helmet>
-  <title>Privacy Policy | 100Eyes Technologies LLP</title>
-        <meta
-          name="description"
-          content="Read 100Eyes Technologies' Privacy Policy to learn how we protect, use, and manage your data with full transparency."
-        />
-        <link rel="canonical" href="https://100eyestechnologies.com/privacy-policy" />
-      </Helmet>
+      <SEO
+        title="Privacy Policy | 100Eyes Technologies LLP"
+        description="Read 100Eyes Technologies' Privacy Policy to learn how we protect, use, and manage your data with full transparency."
+        canonical="https://100eyestechnologies.com/privacy-policy"
+      />
 
       <div className="max-w-5xl mx-auto px-6 py-12">
         <h1 className="text-4xl font-bold text-blue-700 mb-6">Privacy Policy</h1>

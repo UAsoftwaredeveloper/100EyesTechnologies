@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import { Link } from 'react-router-dom'
+import SEO from '../components/SEO'
 
 export default function Contact() {
   const [name, setName] = useState('')
@@ -24,6 +25,7 @@ export default function Contact() {
 
   return (
     <div className="container py-5">
+      <SEO title="Contact Us | 100Eyes Technologies LLP" description="Get in touch with 100Eyes Technologies — enterprise software, web & mobile development, cloud migration, and AI automation services." canonical="https://100eyestechnologies.com/contact-us" />
       <div className="row justify-content-center">
         <div className="col-lg-8">
           <h1 className="mb-4">Contact Us</h1>

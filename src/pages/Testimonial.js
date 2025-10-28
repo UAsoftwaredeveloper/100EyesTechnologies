@@ -1,8 +1,10 @@
 import React from 'react'
+import SEO from '../components/SEO'
 
 export default function Testimonial() {
   return (
             <>  {/* Testimonial Start */}
+                <SEO title="Testimonials | 100Eyes Technologies LLP" description="What clients say about 100Eyes Technologies — case studies and client feedback on our software, cloud and analytics projects." canonical="https://100eyestechnologies.com/testimonial" />
                 <div className="container-fluid testimonial py-5">
                     <div className="container pt-5">
                         <div className="row gy-5 gx-0">

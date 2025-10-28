@@ -1,17 +1,14 @@
 import React from "react";
-import { Helmet } from "react-helmet";
+import SEO from "../components/SEO";
 
 export default function Terms() {
   return (
     <div className="min-h-screen bg-white text-gray-800">
-      <Helmet>
-        <title>Terms and Conditions | 100Eyes Technologies LLP.</title>
-        <meta
-          name="description"
-          content="Read the Terms and Conditions of 100Eyes Technologies LLP for using our services and website."
-        />
-        <link rel="canonical" href="https://100eyestechnologies.com/terms-and-conditions" />
-      </Helmet>
+      <SEO
+        title="Terms and Conditions | 100Eyes Technologies LLP."
+        description="Read the Terms and Conditions of 100Eyes Technologies LLP for using our services and website."
+        canonical="https://100eyestechnologies.com/terms-and-conditions"
+      />
 
       <div className="max-w-5xl mx-auto px-6 py-12">
         <h1 className="text-4xl font-bold text-blue-700 mb-6">Terms and Conditions</h1>

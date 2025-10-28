@@ -40,6 +40,11 @@ export default function Layout() {
                                     <Link className="btn btn-link" to="/service">Our Services</Link>
                                     <Link className="btn btn-link" to="/blogs">Blogs</Link>
                                     <Link className="btn btn-link" to="/call-us">Call Us</Link>
+                                    {/* Outbound resources to provide authoritative references */}
+                                    <div className="mt-3">
+                                        <a className="btn btn-link text-decoration-underline" href="https://developer.mozilla.org/en-US/docs/Web/Performance" target="_blank" rel="noopener noreferrer">Web Performance (MDN)</a>
+                                        <a className="btn btn-link text-decoration-underline" href="https://developers.google.com/search/docs/beginner/seo-starter-guide" target="_blank" rel="noopener noreferrer">Google SEO Guide</a>
+                                    </div>
                                 </div>
                                 <div className="col-sm-6">
                                     <h4 className="text-light mb-4">Legal</h4>
@@ -64,7 +69,7 @@ export default function Layout() {
 
 
 
-            <div>
+       
                 {/* Copyright Start */}
                 <div className="container-fluid copyright bg-dark text-white-50 py-4">
                     <div className="container">
@@ -81,7 +86,7 @@ export default function Layout() {
                 {/* Copyright End */}
                 {/* Back to Top */}
                 <button onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i className="bi bi-arrow-up" /></button>
-            </div>
+       
 
         </>
     )

@@ -1,18 +1,15 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { Helmet } from "react-helmet";
+import SEO from "../components/SEO";
 
 export default function Sitemap() {
   return (
     <div className="container my-5">
-      <Helmet>
-        <title>Site Map | 100Eyes Technologies LLP</title>
-        <meta
-          name="description"
-          content="Explore the sitemap of 100Eyes Technologies LLP for easy navigation across all our services and information pages."
-        />
-        <link rel="canonical" href="https://100eyestechnologies.com/sitemap" />
-      </Helmet>
+      <SEO
+        title="Site Map | 100Eyes Technologies LLP"
+        description="Explore the sitemap of 100Eyes Technologies LLP for easy navigation across all our services and information pages."
+        canonical="https://100eyestechnologies.com/sitemap"
+      />
 
       <h1 className="mb-4 text-primary fw-bold">Site Map</h1>
       <p className="text-muted mb-4">

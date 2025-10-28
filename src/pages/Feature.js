@@ -29,7 +29,7 @@ export default function Feature() {
         />
         <meta
           property="og:image"
-          content="https://100eyestechnologies.com/img/feature.jpg"
+          content="https://100eyestechnologies.com/img/feature.webp"
         />
       </Helmet>
 
