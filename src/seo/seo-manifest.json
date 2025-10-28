@@ -1,0 +1,317 @@
+{
+  "/": {
+    "title": "100Eyes Technologies LLP | Enterprise Software & AI Automation",
+    "description": "100Eyes Technologies delivers enterprise-grade software, AI automation, and cloud solutions to help businesses scale securely.",
+    "keywords": "enterprise software, AI automation, cloud solutions, software development, 100Eyes Technologies",
+    "canonical": "https://100eyestechnologies.com/",
+    "image": "https://100eyestechnologies.com/img/logo.webp",
+    "h1": "100Eyes Technologies LLP",
+    "noIndex": false,
+    "internalLinks": [
+      "/about-us",
+      "/service",
+      "/contact-us",
+      "/blogs",
+      "/ecommerce",
+      "/feature",
+      "/mobile-app-development",
+      "/digital-marketing",
+      "/custom-software-development",
+      "/content-management-system",
+      "/customer-relationship-management",
+      "/business-automation-cloud",
+      "/on-payroll",
+      "/team",
+      "/testimonial"
+    ]
+  },
+  "/404": {
+    "title": "404 - Page Not Found | 100Eyes Technologies",
+    "description": "The page you requested was not found.",
+    "keywords": "404, page not found",
+    "canonical": "https://100eyestechnologies.com/404",
+    "image": "https://100eyestechnologies.com/img/logo.webp",
+    "h1": "404 Page",
+    "noIndex": true,
+    "internalLinks": [
+      "/"
+    ]
+  },
+  "/about-us": {
+    "title": "About 100Eyes Technologies LLP | Leading IT & Software Development Company",
+    "description": "100Eyes Technologies LLP is a Delhi-based IT and software development company specializing in enterprise solutions, web & mobile apps, AI automation, and cloud transformation.",
+    "keywords": "about 100eyes technologies, software company, enterprise development, AI services, cloud transformation",
+    "canonical": "https://100eyestechnologies.com/about-us",
+    "image": "https://100eyestechnologies.com/img/about-banner.webp",
+    "h1": "About 100Eyes Technologies LLP",
+    "noIndex": false,
+    "internalLinks": [
+      "/service",
+      "/contact-us"
+    ]
+  },
+  "/appointment": {
+    "title": "Online Appointment | 100Eyes Technologies",
+    "description": "Schedule an appointment with 100Eyes Technologies to discuss your software, web, or cloud project.",
+    "keywords": "appointment, schedule meeting, contact 100eyes",
+    "canonical": "https://100eyestechnologies.com/appointment",
+    "image": "https://100eyestechnologies.com/img/logo.webp",
+    "h1": "Schedule an Appointment",
+    "noIndex": false,
+    "internalLinks": [
+      "/",
+      "/contact-us"
+    ]
+  },
+  "/blogs": {
+    "title": "100Eyes Technologies: Innovative IT Solutions for Modern Businesses",
+    "description": "Discover 100Eyes Technologies' comprehensive IT solutions including web development, eCommerce, SaaS, and software applications. Learn how our expert team delivers secure, scalable, and intelligent digital solutions.",
+    "keywords": "100Eyes Technologies, IT solutions, web development, eCommerce, SaaS, software development, cloud applications, digital transformation, tech experts, business automation",
+    "canonical": "https://100eyestechnologies.com/blogs",
+    "image": "https://100eyestechnologies.com/img/logo.webp",
+    "h1": "Blogs",
+    "noIndex": false,
+    "internalLinks": [
+      "/",
+      "/contact-us"
+    ]
+  },
+  "/business-automation-cloud": {
+    "title": "Business Automation & Cloud Solutions",
+    "description": "Transform your business with cloud-based automation solutions. 100 Eyes Technologies helps startups and SMEs improve efficiency, reduce costs, and achieve seamless digital operations.",
+    "keywords": "Business automation India, cloud solutions, workflow automation, SME digital tools, business efficiency software, 100 Eyes Technologies",
+    "canonical": "https://100eyestechnologies.com/business-automation-cloud",
+    "image": "https://100eyestechnologies.com/img/logo.webp",
+    "h1": "Business Automation & Cloud Solutions",
+    "noIndex": false,
+    "internalLinks": [
+      "/",
+      "/service",
+      "/contact-us"
+    ]
+  },
+  "/call-us": {
+    "title": "Call Us | 100Eyes Technologies LLP",
+    "description": "Call or email 100Eyes Technologies. We're available Monday to Saturday to discuss enterprise software, web and mobile projects.",
+    "keywords": "call 100eyes, phone contact, contact phone, software consultation",
+    "canonical": "https://100eyestechnologies.com/call-us",
+    "image": "https://100eyestechnologies.com/img/footer.webp",
+    "h1": "Call Us",
+    "noIndex": false,
+    "internalLinks": [
+      "/contact-us"
+    ]
+  },
+  "/category-page": {
+    "title": "Category Not Found | 100 Eyes Technologies",
+    "description": "Category not found. The requested category does not exist or has no published posts.",
+    "keywords": "category not found, blog categories, 100eyes blogs",
+    "canonical": "https://100eyestechnologies.com/category-page",
+    "image": "https://100eyestechnologies.com/img/logo.webp",
+    "h1": "Category Not Found",
+    "noIndex": false,
+    "internalLinks": [
+      "/",
+      "/blogs"
+    ]
+  },
+  "/contact-us": {
+    "title": "Contact Us | 100Eyes Technologies LLP",
+    "description": "Get in touch with 100Eyes Technologies — enterprise software, web & mobile development, cloud migration, and AI automation services.",
+    "keywords": "contact 100eyes, contact us, enterprise software inquiry, AI automation contact",
+    "canonical": "https://100eyestechnologies.com/contact-us",
+    "image": "https://100eyestechnologies.com/img/logo.webp",
+    "h1": "Contact Us",
+    "noIndex": false,
+    "internalLinks": [
+      "/",
+      "/about-us"
+    ]
+  },
+  "/content-management-system": {
+    "title": "Content Management System Services",
+    "description": "Manage your digital content efficiently with 100 Eyes Technologies CMS solutions. Create, edit, and organize content with ease, ensuring a seamless user experience for your website.",
+    "keywords": "Content Management System, CMS India, website content management, digital content solutions, 100 Eyes Technologies, CMS services",
+    "canonical": "https://100eyestechnologies.com/content-management-system",
+    "image": "https://100eyestechnologies.com/img/logo.webp",
+    "h1": "Content Management System (CMS) Services",
+    "noIndex": false,
+    "internalLinks": [
+      "/",
+      "/service",
+      "/contact-us"
+    ]
+  },
+  "/custom-software-development": {
+    "title": "Custom Software Development for Local Businesses",
+    "description": "100 Eyes Technologies provides custom software development solutions tailored for small and medium businesses in India. Streamline operations, automate workflows, and achieve digital transformation.",
+    "keywords": "Custom software, software development India, business software solutions, SME software, workflow automation, digital transformation, 100 Eyes Technologies",
+    "canonical": "https://100eyestechnologies.com/custom-software-development",
+    "image": "https://100eyestechnologies.com/img/logo.webp",
+    "h1": "Custom Software Development",
+    "noIndex": false,
+    "internalLinks": [
+      "/",
+      "/service",
+      "/contact-us"
+    ]
+  },
+  "/customer-relationship-management": {
+    "title": "Customer Relationship Management (CRM) Solutions",
+    "description": "100 Eyes Technologies offers powerful CRM solutions tailored for startups and SMEs. Manage leads, automate sales processes, and build lasting customer relationships with our scalable CRM systems.",
+    "keywords": "CRM India, customer relationship management, CRM for SMEs, sales automation, lead management, 100 Eyes Technologies",
+    "canonical": "https://100eyestechnologies.com/customer-relationship-management",
+    "image": "https://100eyestechnologies.com/img/logo.webp",
+    "h1": "Customer Relationship Management (CRM) Solutions",
+    "noIndex": false,
+    "internalLinks": [
+      "/",
+      "/service",
+      "/contact-us"
+    ]
+  },
+  "/digital-marketing": {
+    "title": "Digital Marketing & SEO Services for Startups",
+    "description": "Boost your online presence with 100 Eyes Technologies' digital marketing and SEO services. Get your startup or small business noticed on Google and attract more customers effectively.",
+    "keywords": "Digital marketing India, SEO services, startup marketing solutions, online visibility, SME marketing, 100 Eyes Technologies",
+    "canonical": "https://100eyestechnologies.com/digital-marketing-seo",
+    "image": "https://100eyestechnologies.com/img/logo.webp",
+    "h1": "Digital Marketing & SEO",
+    "noIndex": false,
+    "internalLinks": [
+      "/",
+      "/service",
+      "/contact-us"
+    ]
+  },
+  "/ecommerce": {
+    "title": "E-Commerce Development & Solutions",
+    "description": "Build a scalable, secure and conversion-focused e-commerce store with 100 Eyes Technologies. We deliver custom e-commerce development, payment integration, marketplace solutions, and growth strategies for startups and SMEs.",
+    "keywords": "E-commerce development India, online store development, Shopify alternatives, custom e-commerce, payment gateway integration, marketplace development, 100 Eyes Technologies",
+    "canonical": "https://100eyestechnologies.com/ecommerce",
+    "image": "https://100eyestechnologies.com/img/logo.webp",
+    "h1": "E-Commerce Categories",
+    "noIndex": false,
+    "internalLinks": [
+      "/",
+      "/service",
+      "/contact-us"
+    ]
+  },
+  "/feature": {
+    "title": "Top Software Features | 100 Eyes Technologies",
+    "description": "Explore AI-powered automation, cloud scalability, and enterprise-grade security built into every 100 Eyes Technologies solution.",
+    "keywords": "software features, AI automation features, cloud scalability, enterprise security",
+    "canonical": "https://100eyestechnologies.com/feature",
+    "image": "https://100eyestechnologies.com/img/feature.webp",
+    "h1": "Our Software Features",
+    "noIndex": false,
+    "internalLinks": [
+      "/service"
+    ]
+  },
+  "/mobile-app-development": {
+    "title": "Mobile App Development for SMEs",
+    "description": "100 Eyes Technologies offers top-rated mobile app development for SMEs and startups. Create engaging and functional Android & iOS apps to enhance customer experience and grow your business.",
+    "keywords": "Mobile app development India, Android apps, iOS apps, SME app solutions, startup mobile apps, 100 Eyes Technologies",
+    "canonical": "https://100eyestechnologies.com/mobile-app-development",
+    "image": "https://100eyestechnologies.com/img/logo.webp",
+    "h1": "Mobile App Development",
+    "noIndex": false,
+    "internalLinks": [
+      "/",
+      "/service",
+      "/contact-us"
+    ]
+  },
+  "/on-payroll": {
+    "title": "Technical Resource Payroll Services",
+    "description": "Manage your workforce efficiently with 100 Eyes Technologies Technical Resource Payroll solutions. Ensure accurate payroll processing, compliance, and resource management for your business.",
+    "keywords": "Technical Resource Payroll, payroll management India, employee payroll solutions, HR tech services, workforce management, 100 Eyes Technologies",
+    "canonical": "https://100eyestechnologies.com/on-payroll",
+    "image": "https://100eyestechnologies.com/img/logo.webp",
+    "h1": "Technical Resource Payroll Services",
+    "noIndex": false,
+    "internalLinks": [
+      "/",
+      "/contact-us"
+    ]
+  },
+  "/privacy-policy": {
+    "title": "Privacy Policy | 100Eyes Technologies LLP",
+    "description": "Read 100Eyes Technologies' Privacy Policy to learn how we protect, use, and manage your data with full transparency.",
+    "keywords": "privacy policy, data protection, 100eyes privacy",
+    "canonical": "https://100eyestechnologies.com/privacy-policy",
+    "image": "https://100eyestechnologies.com/img/logo.webp",
+    "h1": "Privacy Policy",
+    "noIndex": false,
+    "internalLinks": [
+      "/",
+      "/contact-us"
+    ]
+  },
+  "/service": {
+    "title": "Web Development Services for Startups & SMEs",
+    "description": "Get responsive and SEO-friendly web development services for startups and small businesses in India. 100 Eyes Technologies delivers affordable, custom web solutions that help your business grow.",
+    "keywords": "Web development India, responsive website, SEO-friendly website, startup web solutions, small business web development, 100 Eyes Technologies",
+    "canonical": "https://100eyestechnologies.com/web-development-services",
+    "image": "https://100eyestechnologies.com/img/logo.webp",
+    "h1": "Web Development Services",
+    "noIndex": false,
+    "internalLinks": [
+      "/",
+      "/contact-us"
+    ]
+  },
+  "/sitemap": {
+    "title": "Site Map | 100Eyes Technologies LLP",
+    "description": "Explore the sitemap of 100Eyes Technologies LLP for easy navigation across all our services and information pages.",
+    "keywords": "about 100eyes technologies, software company, enterprise development, AI services, cloud transformation",
+    "canonical": "https://100eyestechnologies.com/sitemap",
+    "image": "https://100eyestechnologies.com/img/logo.webp",
+    "h1": "Site Map",
+    "noIndex": false,
+    "internalLinks": [
+      "/",
+      "/contact-us"
+    ]
+  },
+  "/team": {
+    "title": "Our Team | 100Eyes Technologies",
+    "description": "Meet the 100Eyes Technologies team — engineers, designers, and analysts building scalable software solutions.",
+    "keywords": "our team, software engineers, designers, 100eyes team, enterprise engineers",
+    "canonical": "https://100eyestechnologies.com/team",
+    "image": "https://100eyestechnologies.com/img/team-1.webp",
+    "h1": "Our Team",
+    "noIndex": false,
+    "internalLinks": [
+      "/about-us"
+    ]
+  },
+  "/terms-and-conditions": {
+    "title": "Terms and Conditions | 100Eyes Technologies LLP.",
+    "description": "Read the Terms and Conditions of 100Eyes Technologies LLP for using our services and website.",
+    "keywords": "terms and conditions, legal, 100eyes terms",
+    "canonical": "https://100eyestechnologies.com/terms-and-conditions",
+    "image": "https://100eyestechnologies.com/img/logo.webp",
+    "h1": "Terms & Conditions",
+    "noIndex": false,
+    "internalLinks": [
+      "/",
+      "/privacy-policy"
+    ]
+  },
+  "/testimonial": {
+    "title": "Testimonials | 100Eyes Technologies",
+    "description": "Read client testimonials and case studies about how 100Eyes Technologies delivered results.",
+    "keywords": "testimonials, client reviews, case studies, 100eyes reviews",
+    "canonical": "https://100eyestechnologies.com/testimonial",
+    "image": "https://100eyestechnologies.com/img/testimonial.webp",
+    "h1": "Testimonials",
+    "noIndex": false,
+    "internalLinks": [
+      "/case-studies",
+      "/contact-us"
+    ]
+  }
+}

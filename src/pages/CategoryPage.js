@@ -1,6 +1,6 @@
 import React from "react";
 import { useParams, Link } from "react-router-dom";
-import Helmet from "../components/Helmet";
+import SEO from "../components/SEO";
 import categoriesData from "../data/categories.json"; // <-- Import JSON
 
 export default function CategoryPage() {
@@ -33,27 +33,24 @@ export default function CategoryPage() {
 
   return (
     <div className="container my-5">
-      <Helmet>
-        <title>{cat.meta.title}</title>
-        <meta name="description" content={cat.meta.description} />
-        <meta name="keywords" content={cat.meta.keywords} />
-
-        {/* Open Graph */}
+      <SEO
+        title={cat.meta.title.replace(/\s*\|\s*100 Eyes Technologies$/i, '')}
+        description={cat.meta.description}
+        keywords={cat.meta.keywords}
+        image={cat.meta.image}
+        canonical={`https://100eyestechnologies.com/${slug}`}
+      >
+        {/* Preserve Open Graph & Twitter tags for category pages */}
         <meta property="og:type" content="website" />
         <meta property="og:title" content={cat.meta.title} />
         <meta property="og:description" content={cat.meta.description} />
         <meta property="og:image" content={cat.meta.image} />
-        <meta
-          property="og:url"
-          content={`https://100eyestechnologies.com/${slug}`}
-        />
-
-        {/* Twitter */}
+        <meta property="og:url" content={`https://100eyestechnologies.com/${slug}`} />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={cat.meta.title} />
         <meta name="twitter:description" content={cat.meta.description} />
         <meta name="twitter:image" content={cat.meta.image} />
-      </Helmet>
+      </SEO>
 
       <div className="row g-4">
         <div className="col-md-5">

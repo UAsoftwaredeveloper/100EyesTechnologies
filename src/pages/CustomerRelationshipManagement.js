@@ -1,14 +1,14 @@
 import React from "react";
-import Helmet from "../components/Helmet";
+import SEO from "../components/SEO";
 
 const CustomerRelationshipManagement = () => {
   return (
     <>
-      <Helmet>
-        <title>Customer Relationship Management (CRM) Solutions | 100 Eyes Technologies</title>
-        <meta name="description" content="100 Eyes Technologies offers powerful CRM solutions tailored for startups and SMEs. Manage leads, automate sales processes, and build lasting customer relationships with our scalable CRM systems." />
-        <meta name="keywords" content="CRM India, customer relationship management, CRM for SMEs, sales automation, lead management, 100 Eyes Technologies" />
-      </Helmet>
+      <SEO
+        title="Customer Relationship Management (CRM) Solutions"
+        description="100 Eyes Technologies offers powerful CRM solutions tailored for startups and SMEs. Manage leads, automate sales processes, and build lasting customer relationships with our scalable CRM systems."
+        keywords="CRM India, customer relationship management, CRM for SMEs, sales automation, lead management, 100 Eyes Technologies"
+      />
 
       <main className="container py-5">
         <h1 className="mb-4 text-center">Customer Relationship Management (CRM) Solutions</h1>

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import Helmet from "../components/Helmet";
+import SEO from "../components/SEO";
 
 // Example e-commerce categories
 const categories = [
@@ -15,11 +15,11 @@ const categories = [
 
 const ECommerce = () => (
    <>
-      <Helmet>
-        <title>E-Commerce Development & Solutions | 100 Eyes Technologies</title>
-        <meta name="description" content="Build a scalable, secure and conversion-focused e-commerce store with 100 Eyes Technologies. We deliver custom e-commerce development, payment integration, marketplace solutions, and growth strategies for startups and SMEs." />
-        <meta name="keywords" content="E-commerce development India, online store development, Shopify alternatives, custom e-commerce, payment gateway integration, marketplace development, 100 Eyes Technologies" />
-      </Helmet>
+      <SEO
+        title="E-Commerce Development & Solutions"
+        description="Build a scalable, secure and conversion-focused e-commerce store with 100 Eyes Technologies. We deliver custom e-commerce development, payment integration, marketplace solutions, and growth strategies for startups and SMEs."
+        keywords="E-commerce development India, online store development, Shopify alternatives, custom e-commerce, payment gateway integration, marketplace development, 100 Eyes Technologies"
+      />
      <div>
         <h1>E-Commerce Categories</h1>
         <p>

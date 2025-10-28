@@ -1,129 +1,141 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://100eyestechnologies.com/</loc>
-    <lastmod>2025-10-22</lastmod>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <priority>0.7</priority>
   </url>
-
+  <url>
+    <loc>https://100eyestechnologies.com/404</loc>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://100eyestechnologies.com/about-us</loc>
-    <lastmod>2025-10-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://100eyestechnologies.com/service</loc>
-    <lastmod>2025-10-22</lastmod>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.7</priority>
   </url>
-
+  <url>
+    <loc>https://100eyestechnologies.com/appointment</loc>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://100eyestechnologies.com/blogs</loc>
-    <lastmod>2025-10-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
-
   <url>
-    <loc>https://100eyestechnologies.com/contact-us</loc>
-    <lastmod>2025-10-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://100eyestechnologies.com/business-automation-cloud</loc>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
-
   <url>
     <loc>https://100eyestechnologies.com/call-us</loc>
-    <lastmod>2025-10-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://100eyestechnologies.com/on-payroll</loc>
-    <lastmod>2025-10-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
-
   <url>
-    <loc>https://100eyestechnologies.com/mobile-app-development</loc>
-    <lastmod>2025-10-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://100eyestechnologies.com/digital-marketing</loc>
-    <lastmod>2025-10-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://100eyestechnologies.com/custome-software-development</loc>
-    <lastmod>2025-10-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://100eyestechnologies.com/customer-relationship-management</loc>
-    <lastmod>2025-10-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://100eyestechnologies.com/category-page</loc>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
-
+  <url>
+    <loc>https://100eyestechnologies.com/contact-us</loc>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://100eyestechnologies.com/content-management-system</loc>
-    <lastmod>2025-10-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
-
   <url>
-    <loc>https://100eyestechnologies.com/business-automation</loc>
-    <lastmod>2025-10-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://100eyestechnologies.com/custom-software-development</loc>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
-
+  <url>
+    <loc>https://100eyestechnologies.com/customer-relationship-management</loc>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://100eyestechnologies.com/digital-marketing</loc>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://100eyestechnologies.com/ecommerce</loc>
-    <lastmod>2025-10-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
-
+  <url>
+    <loc>https://100eyestechnologies.com/feature</loc>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://100eyestechnologies.com/mobile-app-development</loc>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://100eyestechnologies.com/on-payroll</loc>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://100eyestechnologies.com/privacy-policy</loc>
-    <lastmod>2025-10-22</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
-
+  <url>
+    <loc>https://100eyestechnologies.com/service</loc>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://100eyestechnologies.com/sitemap</loc>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://100eyestechnologies.com/team</loc>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://100eyestechnologies.com/terms-and-conditions</loc>
-    <lastmod>2025-10-22</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
-
   <url>
-    <loc>https://100eyestechnologies.com/features</loc>
-    <lastmod>2025-10-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
-  </url>
-   <url>
-    <loc>https://100eyestechnologies.com/sitemap</loc>
-    <lastmod>2025-10-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
+    <loc>https://100eyestechnologies.com/testimonial</loc>
+    <lastmod>2025-10-28T14:51:52.823Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

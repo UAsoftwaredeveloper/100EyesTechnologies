@@ -1,37 +1,22 @@
 import React from "react";
-import Helmet from "../components/Helmet";
+import SEO from "../components/SEO";
 import features from "../data/features.json";
 
 export default function Feature() {
   return (
     <div className="container my-5">
-      <Helmet>
-        <title>Top Software Features | 100 Eyes Technologies</title>
-        <meta
-          name="description"
-          content="Explore AI-powered automation, cloud scalability, and enterprise-grade security built into every 100 Eyes Technologies solution. Designed for high-performance business growth."
-        />
-        <meta
-          name="keywords"
-          content="software features, AI automation, data analytics, cloud systems, enterprise security, 100 eyes technologies"
-        />
-        <meta
-          property="og:title"
-          content="Top Software Features | 100 Eyes Technologies"
-        />
-        <meta
-          property="og:description"
-          content="Smart, secure, and scalable — explore the unique features that make 100 Eyes Technologies solutions stand out."
-        />
-        <meta
-          property="og:url"
-          content="https://100eyestechnologies.com/features"
-        />
-        <meta
-          property="og:image"
-          content="https://100eyestechnologies.com/img/feature.webp"
-        />
-      </Helmet>
+      <SEO
+        title="Top Software Features"
+        description="Explore AI-powered automation, cloud scalability, and enterprise-grade security built into every 100 Eyes Technologies solution. Designed for high-performance business growth."
+        keywords="software features, AI automation, data analytics, cloud systems, enterprise security, 100 eyes technologies"
+        image="https://100eyestechnologies.com/img/feature.webp"
+      >
+        {/* Preserve OG tags for fine control */}
+        <meta property="og:title" content="Top Software Features | 100 Eyes Technologies" />
+        <meta property="og:description" content="Smart, secure, and scalable — explore the unique features that make 100 Eyes Technologies solutions stand out." />
+        <meta property="og:url" content="https://100eyestechnologies.com/features" />
+        <meta property="og:image" content="https://100eyestechnologies.com/img/feature.webp" />
+      </SEO>
 
       <div className="text-center mb-5">
         <h1 className="fw-bold">Our Software Features</h1>

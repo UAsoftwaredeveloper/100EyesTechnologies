@@ -1,14 +1,14 @@
 import React from "react";
-import Helmet from "../components/Helmet";
+import SEO from "../components/SEO";
 
 const BusinessAutomationCloud = () => {
   return (
     <>
-      <Helmet>
-        <title>Business Automation & Cloud Solutions | 100 Eyes Technologies</title>
-        <meta name="description" content="Transform your business with cloud-based automation solutions. 100 Eyes Technologies helps startups and SMEs improve efficiency, reduce costs, and achieve seamless digital operations." />
-        <meta name="keywords" content="Business automation India, cloud solutions, workflow automation, SME digital tools, business efficiency software, 100 Eyes Technologies" />
-      </Helmet>
+      <SEO
+        title="Business Automation & Cloud Solutions"
+        description="Transform your business with cloud-based automation solutions. 100 Eyes Technologies helps startups and SMEs improve efficiency, reduce costs, and achieve seamless digital operations."
+        keywords="Business automation India, cloud solutions, workflow automation, SME digital tools, business efficiency software, 100 Eyes Technologies"
+      />
 
       <main className="container py-5">
         <h1 className="mb-4 text-center">Business Automation & Cloud Solutions</h1>

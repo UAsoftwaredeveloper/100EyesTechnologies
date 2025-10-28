@@ -1,14 +1,14 @@
 import React from "react";
-import Helmet from "../components/Helmet";
+import SEO from "../components/SEO";
 
 const TechnicalResourcePayroll = () => {
   return (
     <>
-      <Helmet>
-        <title>Technical Resource Payroll Services | 100 Eyes Technologies</title>
-        <meta name="description" content="Manage your workforce efficiently with 100 Eyes Technologies Technical Resource Payroll solutions. Ensure accurate payroll processing, compliance, and resource management for your business." />
-        <meta name="keywords" content="Technical Resource Payroll, payroll management India, employee payroll solutions, HR tech services, workforce management, 100 Eyes Technologies" />
-      </Helmet>
+      <SEO
+        title="Technical Resource Payroll Services"
+        description="Manage your workforce efficiently with 100 Eyes Technologies Technical Resource Payroll solutions. Ensure accurate payroll processing, compliance, and resource management for your business."
+        keywords="Technical Resource Payroll, payroll management India, employee payroll solutions, HR tech services, workforce management, 100 Eyes Technologies"
+      />
 
       <main className="container py-5">
         <h1 className="mb-4 text-center">Technical Resource Payroll Services</h1>

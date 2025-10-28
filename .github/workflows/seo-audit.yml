@@ -1,0 +1,42 @@
+name: SEO Audit
+
+on:
+  push:
+    branches: [ main, Production ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  seo-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Generate SEO manifest
+        run: node scripts/generate-seo-manifest.js
+
+      - name: Run SEO audit
+        run: node scripts/seo-audit.js ${{ env.BASE_URL || 'https://100eyestechnologies.com' }}
+
+      - name: Upload audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: seo-audit-report
+          path: reports/
+
+      - name: Fail on missing critical metadata
+        # The audit writes a timestamped report; pick latest and fail if any page misses title or metaDescription
+        run: |
+          REPORT=$(ls reports/seo-audit-*.json 2>/dev/null | sort | tail -n1)
+          if [ -z "$REPORT" ]; then echo "No audit report found"; exit 1; fi
+          node -e "const fs=require('fs');const r=JSON.parse(fs.readFileSync(process.argv[1]));const bad=r.summary.filter(s=>s.issues.includes('missing title')||s.issues.includes('missing meta description'));if(bad.length){console.error('Missing critical metadata on routes:',bad.map(b=>b.route).join(', '));process.exit(2);}console.log('SEO audit passed critical checks');" "$REPORT"

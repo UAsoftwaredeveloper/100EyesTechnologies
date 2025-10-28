@@ -1,23 +1,18 @@
 // BlogPage.jsx
 import React from "react";
-import Helmet from "../components/Helmet";
+import SEO from "../components/SEO";
 
 const Blogs = () => {
   return (
     <>
       {/* SEO Meta Data */}
-      <Helmet>
-        <title>100Eyes Technologies: Innovative IT Solutions for Modern Businesses</title>
-        <meta
-          name="description"
-          content="Discover 100Eyes Technologies' comprehensive IT solutions including web development, eCommerce, SaaS, and software applications. Learn how our expert team delivers secure, scalable, and intelligent digital solutions."
-        />
-        <meta
-          name="keywords"
-          content="100Eyes Technologies, IT solutions, web development, eCommerce, SaaS, software development, cloud applications, digital transformation, tech experts, business automation"
-        />
+      <SEO
+        title="100Eyes Technologies: Innovative IT Solutions for Modern Businesses"
+        description="Discover 100Eyes Technologies' comprehensive IT solutions including web development, eCommerce, SaaS, and software applications. Learn how our expert team delivers secure, scalable, and intelligent digital solutions."
+        keywords="100Eyes Technologies, IT solutions, web development, eCommerce, SaaS, software development, cloud applications, digital transformation, tech experts, business automation"
+      >
         <meta name="robots" content="index, follow" />
-      </Helmet>
+      </SEO>
 
       {/* Blog Content */}
       <div className="container my-5">

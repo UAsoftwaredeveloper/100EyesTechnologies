@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import Helmet from "../components/Helmet";
+import SEO from "../components/SEO";
 function Home() {
     const [apptName, setApptName] = useState('')
     const [apptEmail, setApptEmail] = useState('')
@@ -108,15 +108,13 @@ const structuredData = {
 };
     return (
         <>
-           <Helmet>
-        {/* existing meta tags you already have */}
-        <title>100 Eyes Technologies - Custom Software, Web & Mobile Apps, Cloud Solutions</title>
-        <meta name="description" content="100 Eyes Technologies provides custom software development, responsive web & mobile applications, cloud and digital transformation services for startups and SMEs." />
-        {/* JSON-LD structured data */}
-        <script type="application/ld+json">
-          {JSON.stringify(structuredData)}
-        </script>
-      </Helmet>
+                    <SEO
+                        title="Custom Software, Web & Mobile Apps, Cloud Solutions"
+                        description="100 Eyes Technologies provides custom software development, responsive web & mobile applications, cloud and digital transformation services for startups and SMEs."
+                    >
+                        {/* JSON-LD structured data */}
+                        <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
+                    </SEO>
             <div>
 
                 {/* About Start */}

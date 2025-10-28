@@ -2,13 +2,14 @@ import React from 'react'
 import { Link, Outlet } from 'react-router-dom'
 import Menu from './Menu'
 import Top from './Top'
+import ManifestSEO from '../../components/ManifestSEO'
 import PageBanner from '../../components/PageBanner'
 import socialLinks from '../../config/socialLinks'
 
 export default function Layout() {
     return (
         <>
-          
+            <ManifestSEO />
             <Top />
             <Menu />
             <PageBanner />

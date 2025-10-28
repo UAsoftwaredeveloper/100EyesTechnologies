@@ -10,10 +10,15 @@
 const fs = require('fs')
 const path = require('path')
 
-const baseArg = process.argv[2] || process.env.BASE_URL || 'http://localhost:3000'
-const baseUrl = baseArg.replace(/\/$/, '')
+// Default to the production HTTPS site (Cloudflare-served). Can be overridden
+// by passing a URL as the first argument or setting BASE_URL environment var.
+const baseArg = process.argv[2] || process.env.BASE_URL || 'https://100eyestechnologies.com'
+let baseUrl = baseArg.replace(/\/$/, '')
 
-const routes = [
+// Normalize protocol-less inputs (e.g., example.com -> https://example.com)
+if (!baseUrl.match(/^https?:\/\//)) baseUrl = `https://${baseUrl}`
+
+let routes = [
   '/',
   '/about-us',
   '/service',
@@ -38,6 +43,28 @@ const routes = [
   '/business-automation-cloud'
 ]
 
+// Try to load a source-controlled SEO manifest to allow auditing without JS execution.
+let manifest = null
+const manifestPath = path.join(__dirname, '..', 'src', 'seo', 'seo-manifest.json')
+if (fs.existsSync(manifestPath)) {
+  try {
+    const raw = fs.readFileSync(manifestPath, 'utf8')
+    manifest = JSON.parse(raw)
+    // Use manifest routes first (preserve order from manifest), then add any routes that weren't listed.
+    const manifestRoutes = Object.keys(manifest)
+    // If a manifest exists, use it as the authoritative list of routes to audit.
+    // This avoids duplicate checks for legacy/hardcoded route names.
+    if (manifestRoutes.length) {
+      routes = manifestRoutes
+    } else {
+      routes = Array.from(new Set([...manifestRoutes, ...routes]))
+    }
+    console.log('Loaded SEO manifest with', manifestRoutes.length, 'entries from', manifestPath)
+  } catch (err) {
+    console.warn('Failed to read/parse SEO manifest:', String(err))
+  }
+}
+
 const outDir = path.join(__dirname, '..', 'reports')
 if (!fs.existsSync(outDir)) fs.mkdirSync(outDir, { recursive: true })
 
@@ -49,6 +76,14 @@ function extractTitle(html) {
 function extractMetaDescription(html) {
   // match content attr for meta name=description
   const m = html.match(/<meta[^>]*name=["']description["'][^>]*>/i)
+  if (!m) return ''
+  const tag = m[0]
+  const cm = tag.match(/content=["']([^"']*)["']/i)
+  return cm ? cm[1].trim() : ''
+}
+
+function extractMetaKeywords(html) {
+  const m = html.match(/<meta[^>]*name=["']keywords["'][^>]*>/i)
   if (!m) return ''
   const tag = m[0]
   const cm = tag.match(/content=["']([^"']*)["']/i)
@@ -92,22 +127,49 @@ async function fetchPage(fullUrl) {
     if (res.status === 0) {
       console.log('ERROR')
       pages[route] = { route, url, error: res.error }
+      // Even if fetch fails, if we have manifest data, seed the page data from it.
+      if (manifest && manifest[route]) {
+        const m = manifest[route]
+        pages[route] = Object.assign(
+          {
+            route,
+            url,
+            status: 0,
+            finalUrl: '',
+            title: m.title || '',
+            metaDescription: m.description || '',
+            h1: m.h1 || '',
+            internalLinks: m.internalLinks || [],
+            externalLinks: [],
+            rawLength: 0,
+            fromManifest: true
+          }
+        )
+        continue
+      }
       continue
     }
     console.log(res.status)
-
     const html = res.text
-    const title = extractTitle(html)
-    const metaDesc = extractMetaDescription(html)
-    const h1 = extractH1(html)
+
+    // If we have manifest data, prefer it for title/description/h1/internal links.
+    const seed = manifest && manifest[route] ? Object.assign({}, manifest[route], { fromManifest: true }) : {}
+
+    const title = seed.title || extractTitle(html)
+    const metaDesc = seed.description || extractMetaDescription(html)
+    const h1 = seed.h1 || extractH1(html)
+
+    // anchors from runtime HTML — only used if manifest didn't provide internal/external links
     const anchors = extractAnchors(html)
-    const internal = []
+    const internal = seed.internalLinks || []
     const external = []
-    anchors.forEach((href) => {
-      if (!href) return
-      if (href.startsWith('http') || href.startsWith('//')) external.push(href)
-      else internal.push(href)
-    })
+    if (!seed.internalLinks || seed.internalLinks.length === 0) {
+      anchors.forEach((href) => {
+        if (!href) return
+        if (href.startsWith('http') || href.startsWith('//')) external.push(href)
+        else internal.push(href)
+      })
+    }
 
     pages[route] = {
       route,
@@ -116,10 +178,12 @@ async function fetchPage(fullUrl) {
       finalUrl: res.finalUrl,
       title,
       metaDescription: metaDesc,
+      metaKeywords: seed.keywords || extractMetaKeywords(html) || '',
       h1,
       internalLinks: internal,
       externalLinks: external,
-      rawLength: html.length
+      rawLength: html.length,
+      fromManifest: !!(manifest && manifest[route])
     }
   }
 

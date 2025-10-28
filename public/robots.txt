@@ -1,18 +1,5 @@
-# robots.txt for https://100eyestechnologies.com
-# Canonical rules: a single block for all user-agents to avoid duplicate/ambiguous records
-
 User-agent: *
-# Block admin and internal paths
-Disallow: /admin/
-Disallow: /api/
-Disallow: /dashboard/
-Disallow: /private/
-
-# Allow crawling of everything else
 Allow: /
 
-# Gentle rate limiting for crawlers (seconds between requests)
-Crawl-delay: 5
-
-# Sitemap location (replace with your production sitemap URL if different)
 Sitemap: https://100eyestechnologies.com/sitemap.xml
+# If you have staging or preview environments, add Disallow rules for them here.

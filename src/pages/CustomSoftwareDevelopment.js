@@ -1,14 +1,14 @@
 import React from "react";
-import Helmet from "../components/Helmet";
+import SEO from "../components/SEO";
 
 const CustomSoftwareDevelopment = () => {
   return (
     <>
-      <Helmet>
-        <title>Custom Software Development for Local Businesses | 100 Eyes Technologies</title>
-        <meta name="description" content="100 Eyes Technologies provides custom software development solutions tailored for small and medium businesses in India. Streamline operations, automate workflows, and achieve digital transformation." />
-        <meta name="keywords" content="Custom software, software development India, business software solutions, SME software, workflow automation, digital transformation, 100 Eyes Technologies" />
-      </Helmet>
+      <SEO
+        title="Custom Software Development for Local Businesses"
+        description="100 Eyes Technologies provides custom software development solutions tailored for small and medium businesses in India. Streamline operations, automate workflows, and achieve digital transformation."
+        keywords="Custom software, software development India, business software solutions, SME software, workflow automation, digital transformation, 100 Eyes Technologies"
+      />
 
       <main className="container py-5">
         <h1 className="mb-4 text-center">Custom Software Development</h1>

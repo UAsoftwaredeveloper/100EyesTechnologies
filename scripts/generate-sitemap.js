@@ -1,32 +1,19 @@
 const fs = require('fs')
 const path = require('path')
 
-// NOTE: This is a simple sitemap generator. Adjust routes as your site grows.
-const routes = [
-  '/',
-  '/about-us',
-  '/service',
-  '/blogs',
-  '/contact-us',
-  '/call-us',
-  '/appointment',
-  '/team',
-  '/testimonial',
-  '/privacy-policy',
-  '/terms-and-conditions',
-  '/sitemap',
-  '/on-payroll',
-  '/mobile-app-development',
-  '/web-development-services',
-  '/ecommerce',
-  '/feature',
-  '/custom-software-development',
-  '/digital-marketing-seo',
-  '/customer-relationship-management',
-  '/content-management-system',
-  '/business-automation-cloud'
-]
+// Generate sitemap from authoritative SEO manifest so it's always in sync with metadata
+const manifestPath = path.join(__dirname, '..', 'src', 'seo', 'seo-manifest.json')
+let routes = []
+if (fs.existsSync(manifestPath)) {
+  try {
+    const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'))
+    routes = Object.keys(manifest).filter((k) => typeof k === 'string' && k.startsWith('/'))
+  } catch (e) {
+    console.error('Failed to read SEO manifest:', e.message)
+  }
+}
 
+// Production base URL (Cloudflare / HTTPS). Update if your canonical domain changes.
 const baseUrl = 'https://100eyestechnologies.com'
 const publicDir = path.join(__dirname, '..', 'public')
 const outPath = path.join(publicDir, 'sitemap.xml')

@@ -1,14 +1,14 @@
 import React from "react";
-import Helmet from "../components/Helmet";
+import SEO from "../components/SEO";
 
 const WebDevelopmentServices = () => {
   return (
     <>
-      <Helmet>
-        <title>Web Development Services for Startups & SMEs | 100 Eyes Technologies</title>
-        <meta name="description" content="Get responsive and SEO-friendly web development services for startups and small businesses in India. 100 Eyes Technologies delivers affordable, custom web solutions that help your business grow." />
-        <meta name="keywords" content="Web development India, responsive website, SEO-friendly website, startup web solutions, small business web development, 100 Eyes Technologies" />
-      </Helmet>
+      <SEO
+        title="Web Development Services for Startups & SMEs"
+        description="Get responsive and SEO-friendly web development services for startups and small businesses in India. 100 Eyes Technologies delivers affordable, custom web solutions that help your business grow."
+        keywords="Web development India, responsive website, SEO-friendly website, startup web solutions, small business web development, 100 Eyes Technologies"
+      />
 
       <main className="container py-5">
         <h1 className="mb-4 text-center">Web Development Services</h1>

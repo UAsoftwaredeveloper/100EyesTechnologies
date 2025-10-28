@@ -1,14 +1,14 @@
 import React from "react";
-import Helmet from "../components/Helmet";
+import SEO from "../components/SEO";
 
 const DigitalMarketingSEO = () => {
   return (
     <>
-      <Helmet>
-        <title>Digital Marketing & SEO Services for Startups | 100 Eyes Technologies</title>
-        <meta name="description" content="Boost your online presence with 100 Eyes Technologies' digital marketing and SEO services. Get your startup or small business noticed on Google and attract more customers effectively." />
-        <meta name="keywords" content="Digital marketing India, SEO services, startup marketing solutions, online visibility, SME marketing, 100 Eyes Technologies" />
-      </Helmet>
+      <SEO
+        title="Digital Marketing & SEO Services for Startups"
+        description="Boost your online presence with 100 Eyes Technologies' digital marketing and SEO services. Get your startup or small business noticed on Google and attract more customers effectively."
+        keywords="Digital marketing India, SEO services, startup marketing solutions, online visibility, SME marketing, 100 Eyes Technologies"
+      />
 
       <main className="container py-5">
         <h1 className="mb-4 text-center">Digital Marketing & SEO</h1>

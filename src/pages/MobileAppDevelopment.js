@@ -1,14 +1,14 @@
 import React from "react";
-import Helmet from "../components/Helmet";
+import SEO from "../components/SEO";
 
 const MobileAppDevelopment = () => {
   return (
     <>
-      <Helmet>
-        <title>Mobile App Development for SMEs | 100 Eyes Technologies</title>
-        <meta name="description" content="100 Eyes Technologies offers top-rated mobile app development for SMEs and startups. Create engaging and functional Android & iOS apps to enhance customer experience and grow your business." />
-        <meta name="keywords" content="Mobile app development India, Android apps, iOS apps, SME app solutions, startup mobile apps, 100 Eyes Technologies" />
-      </Helmet>
+      <SEO
+        title="Mobile App Development for SMEs"
+        description="100 Eyes Technologies offers top-rated mobile app development for SMEs and startups. Create engaging and functional Android & iOS apps to enhance customer experience and grow your business."
+        keywords="Mobile app development India, Android apps, iOS apps, SME app solutions, startup mobile apps, 100 Eyes Technologies"
+      />
 
       <main className="container py-5">
         <h1 className="mb-4 text-center">Mobile App Development</h1>

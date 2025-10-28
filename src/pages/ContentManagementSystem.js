@@ -1,14 +1,14 @@
 import React from "react";
-import Helmet from "../components/Helmet";
+import SEO from "../components/SEO";
 
 const ContentManagementSystem = () => {
   return (
     <>
-      <Helmet>
-        <title>Content Management System Services | 100 Eyes Technologies</title>
-        <meta name="description" content="Manage your digital content efficiently with 100 Eyes Technologies CMS solutions. Create, edit, and organize content with ease, ensuring a seamless user experience for your website." />
-        <meta name="keywords" content="Content Management System, CMS India, website content management, digital content solutions, 100 Eyes Technologies, CMS services" />
-      </Helmet>
+      <SEO
+        title="Content Management System Services"
+        description="Manage your digital content efficiently with 100 Eyes Technologies CMS solutions. Create, edit, and organize content with ease, ensuring a seamless user experience for your website."
+        keywords="Content Management System, CMS India, website content management, digital content solutions, 100 Eyes Technologies, CMS services"
+      />
 
       <main className="container py-5">
         <h1 className="mb-4 text-center">Content Management System (CMS) Services</h1>
