@@ -27,7 +27,7 @@ const structuredData = {
   "@type": "Organization",
   "name": "100 Eyes Technologies LLP",
   "url": "https://100eyestechnologies.com",
-  "logo": "https://100eyestechnologies.com/assets/logo.webp",
+  "logo": "https://100eyestechnologies.com/img/logo.webp",
   "foundingDate": "2025-10-01",
   "founders": [
     {
