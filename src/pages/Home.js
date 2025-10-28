@@ -35,7 +35,7 @@ const structuredData = {
       "name": "Umesh Aggarwal"
     }
   ],
-  "description": "100 Eyes Technologies Pvt Ltd is a Delhi-based IT company offering custom software development, web & mobile applications, cloud integration, and digital transformation solutions for startups and SMEs worldwide.",
+    "description": "100 Eyes Technologies LLP is a Delhi-based IT company offering custom software development, web & mobile applications, cloud integration, and digital transformation solutions for startups and SMEs worldwide.",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "New Delhi",

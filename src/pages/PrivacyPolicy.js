@@ -5,7 +5,7 @@ export default function PrivacyPolicy() {
   return (
     <div className="min-h-screen bg-white text-gray-800">
       <Helmet>
-        <title>Privacy Policy | 100Eyes Technologies Pvt. Ltd.</title>
+  <title>Privacy Policy | 100Eyes Technologies LLP</title>
         <meta
           name="description"
           content="Read 100Eyes Technologies' Privacy Policy to learn how we protect, use, and manage your data with full transparency."
@@ -20,7 +20,7 @@ export default function PrivacyPolicy() {
         </p>
 
         <p className="mb-6">
-          At <strong>100Eyes Technologies Pvt. Ltd.</strong>, we value your trust and are fully committed to
+          At <strong>100Eyes Technologies LLP</strong>, we value your trust and are fully committed to
           protecting your personal information. This Privacy Policy describes how we collect, use, and safeguard
           data obtained through our website and services.
         </p>

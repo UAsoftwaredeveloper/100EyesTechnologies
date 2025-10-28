@@ -6,10 +6,10 @@ export default function Sitemap() {
   return (
     <div className="container my-5">
       <Helmet>
-        <title>Site Map | 100Eyes Technologies Pvt. Ltd.</title>
+        <title>Site Map | 100Eyes Technologies LLP</title>
         <meta
           name="description"
-          content="Explore the sitemap of 100Eyes Technologies Pvt. Ltd. for easy navigation across all our services and information pages."
+          content="Explore the sitemap of 100Eyes Technologies LLP for easy navigation across all our services and information pages."
         />
         <link rel="canonical" href="https://100eyestechnologies.com/sitemap" />
       </Helmet>

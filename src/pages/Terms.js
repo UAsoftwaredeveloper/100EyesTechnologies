@@ -5,10 +5,10 @@ export default function Terms() {
   return (
     <div className="min-h-screen bg-white text-gray-800">
       <Helmet>
-        <title>Terms and Conditions | 100Eyes Technologies Pvt. Ltd.</title>
+        <title>Terms and Conditions | 100Eyes Technologies LLP.</title>
         <meta
           name="description"
-          content="Read the Terms and Conditions of 100Eyes Technologies Pvt. Ltd. for using our services and website."
+          content="Read the Terms and Conditions of 100Eyes Technologies LLP for using our services and website."
         />
         <link rel="canonical" href="https://100eyestechnologies.com/terms-and-conditions" />
       </Helmet>
@@ -20,7 +20,7 @@ export default function Terms() {
         </p>
 
         <p className="mb-6">
-          Welcome to <strong>100Eyes Technologies Pvt. Ltd.</strong> By accessing our website or engaging in our
+          Welcome to <strong>100Eyes Technologies LLP</strong> By accessing our website or engaging in our
           services, you agree to the terms and conditions outlined below.
         </p>
 

@@ -70,7 +70,7 @@ export default function Layout() {
                     <div className="container">
                         <div className="row">
                             <div className="col-md-6 text-center text-md-start">
-                                <p className="mb-0">© 2025 100Eyes Technologies Pvt Ltd. All Rights Reserved.</p>
+                                <p className="mb-0">© 2025 100Eyes Technologies LLP. All Rights Reserved.</p>
                             </div>
                             <div className="col-md-6 text-center text-md-end">
                                 <p className="mb-0">Designed by 100Eyes Technologies</p>
