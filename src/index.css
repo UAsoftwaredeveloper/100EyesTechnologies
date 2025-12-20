@@ -44,4 +44,43 @@ a:focus, button:focus, input:focus {
   position: sticky;
   top: var(--topbar-height);
   z-index: 1030;
+  background: white;
+}
+
+/* Responsive logo sizing */
+.responsive-logo {
+  max-width: 200px;
+  height: auto;
+}
+
+@media (max-width: 576px) {
+  .responsive-logo {
+    max-width: 140px;
+  }
+}
+
+@media (max-width: 400px) {
+  .responsive-logo {
+    max-width: 110px;
+  }
+}
+
+/* Prevent navbar items from overlapping */
+.navbar-nav .nav-link {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Ensure topbar doesn't overflow container */
+.site-topbar .d-flex {
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 576px) {
+  .site-topbar .d-flex:last-child {
+    gap: 0.25rem;
+    font-size: 0.875rem;
+  }
 }

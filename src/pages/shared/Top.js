@@ -11,7 +11,7 @@ export default function Top() {
                     <div className="d-flex align-items-center justify-content-between">
                         <div className="d-flex align-items-center">
                             <Link to="/" className="d-flex align-items-center text-decoration-none">
-                                <img src="/img/logo.webp" alt="100Eyes" style={{ width: 200 }} />
+                                <img src="/img/logo.webp" alt="100Eyes" style={{ width: '100%', maxWidth: '200px', minWidth: '120px', height: 'auto' }} className="responsive-logo" />
                                 
                             </Link>
                                {/* <div className="ms-2">
