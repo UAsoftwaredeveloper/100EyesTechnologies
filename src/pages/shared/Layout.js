@@ -67,8 +67,22 @@ export default function Layout() {
                 </div>
             </div>
             {/* Footer End */}
-
-
+            {/* Certifications Section */}
+            <div className="container-fluid bg-dark text-white-50 py-4 border-top border-primary">
+                <div className="container">
+                    <div className="row g-4 align-items-center">
+                        <div className="col-md-6">
+                            <h5 className="text-light mb-3">Certifications</h5>
+                            <p className="mb-2"><i className="fa fa-check-circle text-primary me-2" />GST Certified Organization</p>
+                            <p className="mb-0"><i className="fa fa-check-circle text-primary me-2" />ISO 9001:2015 Certified</p>
+                        </div>
+                        <div className="col-md-6 text-md-end">
+                            <small className="text-muted">Committed to quality, compliance, and customer satisfaction.</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            {/* Certifications End */}
 
        
                 {/* Copyright Start */}
