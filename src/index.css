@@ -5,6 +5,7 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
 }
      #root{
                     margin: 0;
@@ -82,5 +83,168 @@ a:focus, button:focus, input:focus {
   .site-topbar .d-flex:last-child {
     gap: 0.25rem;
     font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 768px) {
+  html, body {
+    overflow-x: hidden;
+  }
+
+  img, svg, video, iframe, embed, object {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .container,
+  .container-fluid,
+  .row,
+  .col,
+  .col-1,
+  .col-2,
+  .col-3,
+  .col-4,
+  .col-5,
+  .col-6,
+  .col-7,
+  .col-8,
+  .col-9,
+  .col-10,
+  .col-11,
+  .col-12,
+  .col-md-1,
+  .col-md-2,
+  .col-md-3,
+  .col-md-4,
+  .col-md-5,
+  .col-md-6,
+  .col-md-7,
+  .col-md-8,
+  .col-md-9,
+  .col-md-10,
+  .col-md-11,
+  .col-md-12,
+  .col-lg-1,
+  .col-lg-2,
+  .col-lg-3,
+  .col-lg-4,
+  .col-lg-5,
+  .col-lg-6,
+  .col-lg-7,
+  .col-lg-8,
+  .col-lg-9,
+  .col-lg-10,
+  .col-lg-11,
+  .col-lg-12 {
+    max-width: 100%;
+  }
+
+  .navbar {
+    position: relative;
+  }
+
+  .navbar-collapse {
+    max-height: 75vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  .navbar-nav {
+    width: 100%;
+    gap: 0.25rem;
+  }
+
+  .navbar-nav .nav-link {
+    white-space: normal;
+    padding: 0.75rem 0.5rem;
+    min-height: 44px;
+    display: block;
+  }
+
+  .site-topbar .d-flex,
+  .site-topbar .d-flex > div {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .display-1,
+  .display-2,
+  .display-3,
+  .display-4,
+  .display-5,
+  .display-6,
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    word-break: break-word;
+  }
+
+  .display-1 { font-size: 2.5rem; }
+  .display-2 { font-size: 2.3rem; }
+  .display-3 { font-size: 2.1rem; }
+  .display-4 { font-size: 1.9rem; }
+  .display-5 { font-size: 1.75rem; }
+  .display-6 { font-size: 1.5rem; }
+
+  .py-5,
+  .pt-5,
+  .pb-5 {
+    padding-top: 2rem !important;
+    padding-bottom: 2rem !important;
+  }
+
+  .my-5,
+  .mt-5,
+  .mb-5 {
+    margin-top: 1.5rem !important;
+    margin-bottom: 1.5rem !important;
+  }
+
+  .btn,
+  .form-control,
+  .form-select,
+  input,
+  textarea,
+  select,
+  button {
+    min-height: 44px;
+  }
+
+  .table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .table {
+    width: 100%;
+    min-width: 640px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container,
+  .container-fluid {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .navbar-brand,
+  .navbar-nav .nav-link {
+    font-size: 0.95rem;
+  }
+
+  .btn,
+  .btn-lg,
+  .btn-sm {
+    width: 100%;
+  }
+
+  .d-flex,
+  .d-flex.align-items-center,
+  .d-flex.justify-content-between {
+    flex-wrap: wrap;
   }
 }

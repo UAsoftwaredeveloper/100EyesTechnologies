@@ -1,4 +1,3 @@
-
 import React from "react";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Layout from "./pages/shared/Layout";
@@ -24,6 +23,8 @@ import DigitalMarketingServices from "./pages/DigitalMarketingSEO";
 import ContentManagementSystem from "./pages/ContentManagementSystem";
 import CustomerRelationshipManagement from "./pages/CustomerRelationshipManagement";
 import OnPayroll from "./pages/OnPayroll";
+import RetailPosPage from './pages/RetailPosPage';
+import RetailPosBlogPage from './pages/RetailPosBlogPage';
 
 import NotFound from "./pages/NotFound";
 
@@ -56,6 +57,8 @@ function ChangeApp() {
                     <Route path="content-management-system" element={<ContentManagementSystem />}></Route>
                     <Route path="business-automation-&-cloud" element={<BusinessAutomation />}></Route>
                    <Route path="sitemap" element={<Sitemap />}></Route>
+                   <Route path="products/retail-pos" element={<RetailPosPage />}></Route>
+                   <Route path="blog/retail-pos-guide" element={<RetailPosBlogPage />}></Route>
                         <Route path="category/:slug" element={<CategoryPage />}></Route>
                     <Route path="*" element={<NotFound />}></Route>
                 </Route>
